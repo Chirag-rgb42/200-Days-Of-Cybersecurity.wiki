@@ -14,3 +14,13 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     ```bash
     git commit -m "Day 1: Initial commit and wiki setup"
     ```
+
+#### Day 2: Python Variables & Inputs
+* **Date:** July 16, 2026
+* **What I Did:** Learned about string and integer data types, handling user input, and formatted string outputs (f-strings).
+* **Key Concept:** `input()` always captures data as a string, so we must use `int()` if we need to convert it to a number.
+* **Code Snippet:**
+    ```python
+    analyst_name = input("Enter your Analyst Name: ")
+    print(f"Welcome,  + analyst_name + "!")
+    ```
