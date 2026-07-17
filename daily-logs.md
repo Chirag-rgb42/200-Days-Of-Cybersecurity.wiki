@@ -24,3 +24,13 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     analyst_name = input("Enter your Analyst Name: ")
     print(f"Welcome,  + analyst_name + "!")
     ```
+
+#### Day 3: Conditional Logic & Password Checking
+* **Date:** July 17, 2026
+* **What I Did:** Learned how programs make decisions using `if`, `elif`, and `else`. Used the `len()` function to calculate string length.
+* **Key Concept:** Indentation matters in Python. Logical blocks of code run only when their specific condition evaluates to true.
+* **Code Snippet:**
+    ```python
+    if len(password) < 8:
+        print("Weak password!")
+    ```
