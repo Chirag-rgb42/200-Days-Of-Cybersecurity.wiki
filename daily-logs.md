@@ -42,6 +42,6 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
 * **Code Snippet:**
     ```python
     for port in range(1, 31):
-        if port == 23:
+        if port == 27:
             print(f"Port {port}: Vulnerable Telnet detected!")
     ```
