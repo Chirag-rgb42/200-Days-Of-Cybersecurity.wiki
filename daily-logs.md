@@ -34,3 +34,14 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if len(password) < 8:
         print("Weak password!")
     ```
+
+#### Day 4: Loops & Network Automation
+* **Date:** July 18, 2026
+* **What I Did:** Learned how to automate repetitive workflows using Python `for` loops and the `range()` function. Simulated a sweep of network ports.
+* **Key Concept:** Iteration allows code blocks to sweep through data ranges rapidly, matching patterns to scale tasks like security auditing.
+* **Code Snippet:**
+    ```python
+    for port in range(1, 31):
+        if port == 23:
+            print(f"Port {port}: Vulnerable Telnet detected!")
+    ```
