@@ -45,3 +45,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         if port == 27:
             print(f"Port {port}: Vulnerable Telnet detected!")
     ```
+
+---
+
+#### Day 5: Dictionaries & Data Structures
+* **Date:** July 19, 2026
+* **What I Did:** Mastered Python dictionaries to map key-value pairings for network inventory tracking.
+* **Key Concept:** Dictionaries provide incredibly fast lookups by using distinct keys to pull associated data fields instantly.
+* **Code Snippet:**
+    ```python
+    protocol_ports = {"SSH": 22, "HTTP": 80}
+    print(protocol_ports["SSH"])
+    ```
