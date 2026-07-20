@@ -57,3 +57,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     protocol_ports = {"SSH": 22, "HTTP": 80}
     print(protocol_ports["SSH"])
     ```
+
+---
+
+#### Day 6: Python Functions & Reusable Code
+* **Date:** July 20, 2026
+* **What I Did:** Learned how to create modular, reusable code using Python `def` functions, parameters, and `return` statements.
+* **Key Concept:** Packaging logic into functions eliminates code duplication and simplifies building complex multi-step automation tools.
+* **Code Snippet:**
+    ```python
+    def check_integrity(original, current):
+        return original == current
+    ```
