@@ -69,3 +69,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     def check_integrity(original, current):
         return original == current
     ```
+
+---
+
+#### Day 8: String Manipulation & Log Field Extraction
+* **Date:** July 22, 2026
+* **What I Did:** Mastered string parsing using Python's `.split()` method to extract specific fields (timestamps, usernames, IP addresses) from raw log entries.
+* **Key Concept:** Splitting raw text into structured lists allows security scripts to extract target values by index position for automated alerting or blocking lists.
+* **Code Snippet:**
+    ```python
+    fields = log_line.split()
+    ip_address = fields[4]
+    ```
