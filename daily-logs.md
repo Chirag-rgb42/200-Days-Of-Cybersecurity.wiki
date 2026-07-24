@@ -81,3 +81,17 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     fields = log_line.split()
     ip_address = fields[4]
     ```
+
+---
+
+#### Day 9: Data Aggregation & Brute-Force Detection
+* **Date:** July 23, 2026
+* **What I Did:** Used Python dictionaries to aggregate log data and count the frequency of events per IP address. Built threshold-based alert logic.
+* **Key Concept:** Counting frequencies allows security analysts to distinguish between normal user errors and high-volume brute-force attacks.
+* **Code Snippet:**
+    ```python
+    if ip in ip_counts:
+        ip_counts[ip] += 1
+    else:
+        ip_counts[ip] = 1
+    ```
