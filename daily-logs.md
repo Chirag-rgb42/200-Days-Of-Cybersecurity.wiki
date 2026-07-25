@@ -95,3 +95,18 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     else:
         ip_counts[ip] = 1
     ```
+
+---
+
+#### Day 10: Error Handling & Robust Scripting
+* **Date:** July 25, 2026
+* **What I Did:** Learned how to use `try`, `except`, and `finally` blocks to handle runtime errors gracefully without letting scripts crash.
+* **Key Concept:** Production-grade security tools must anticipate environment failures (like missing files or permission denials) and recover safely.
+* **Code Snippet:**
+    ```python
+    try:
+        with open("log.txt", "r") as f:
+            f.read()
+    except FileNotFoundError:
+        print("Error: File missing!")
+    ```
