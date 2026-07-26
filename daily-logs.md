@@ -110,3 +110,17 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     except FileNotFoundError:
         print("Error: File missing!")
     ```
+
+---
+
+#### Day 11: Introduction to Object-Oriented Programming (OOP)
+* **Date:** July 26, 2026
+* **What I Did:** Learned the fundamentals of Object-Oriented Programming by creating custom Python classes (`class`), constructors (`__init__`), and object methods to model security alerts.
+* **Key Concept:** OOP allows developers to structure complex security applications by grouping data and behaviors into reusable, modular object blueprints.
+* **Code Snippet:**
+    ```python
+    class SecurityAlert:
+        def __init__(self, ip, severity):
+            self.ip = ip
+            self.severity = severity
+    ```
