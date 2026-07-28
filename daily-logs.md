@@ -124,3 +124,17 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
             self.ip = ip
             self.severity = severity
     ```
+
+---
+
+#### Day 12: Object-Oriented Inheritance
+* **Date:** July 28, 2026
+* **What I Did:** Explored Object-Oriented Inheritance by building a base `Threat` class and specialized child classes (`BruteForceThreat`, `MalwareThreat`) using `super()`.
+* **Key Concept:** Inheritance prevents code duplication by allowing specialized classes to inherit attributes and methods from a common parent blueprint.
+* **Code Snippet:**
+    ```python
+    class BruteForceThreat(Threat):
+        def __init__(self, ip, attempts):
+            super().__init__("Brute-Force", "High", ip)
+            self.attempts = attempts
+    ```
