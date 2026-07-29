@@ -138,3 +138,20 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
             super().__init__("Brute-Force", "High", ip)
             self.attempts = attempts
     ```
+
+---
+
+#### Day 13: Encapsulation & Data Protection in OOP
+* **Date:** July 29, 2026
+* **What I Did:** Mastered encapsulation by hiding object data using private attributes (`__`) and creating controlled getter and setter methods with input validation.
+* **Key Concept:** Encapsulation prevents unauthorized external modification of sensitive object properties, ensuring system integrity and secure state management.
+* **Code Snippet:**
+    ```python
+    class FirewallRule:
+        def __init__(self, ip):
+            self.__ip_address = ip  # Private attribute
+            
+        def set_action(self, action):
+            if action in ["ALLOW", "BLOCK"]:
+                self.__action = action
+    ```
