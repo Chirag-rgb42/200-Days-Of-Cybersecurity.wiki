@@ -155,3 +155,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
             if action in ["ALLOW", "BLOCK"]:
                 self.__action = action
     ```
+
+---
+
+#### Day 14: Polymorphism in Object-Oriented Programming
+* **Date:** July 30, 2026
+* **What I Did:** Mastered polymorphism by creating distinct threat classes that share a common method name (`analyze()`), allowing uniform execution across mixed object lists.
+* **Key Concept:** Polymorphism lets security automation scripts process diverse types of threat data through a single, unified interface without writing complex conditional type checks.
+* **Code Snippet:**
+    ```python
+    for threat in security_queue:
+        threat.analyze()  # Automatically calls the correct specialized method
+    ```
