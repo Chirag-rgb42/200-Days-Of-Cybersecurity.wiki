@@ -167,3 +167,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     for threat in security_queue:
         threat.analyze()  # Automatically calls the correct specialized method
     ```
+
+---
+
+#### Day 15: Introduction to Networking & TCP Sockets
+* **Date:** July 31, 2026
+* **What I Did:** Learned the fundamentals of network programming using Python's `socket` library, creating a TCP client to initiate and handle server connections.
+* **Key Concept:** Sockets act as endpoints for network communication, allowing security tools to interact directly with network services, ports, and protocols.
+* **Code Snippet:**
+    ```python
+    import socket
+    client = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    client.connect(("127.0.0.1", 80))
+    ```
