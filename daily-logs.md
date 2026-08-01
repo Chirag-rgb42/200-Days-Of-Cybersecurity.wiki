@@ -180,3 +180,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     client = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     client.connect(("127.0.0.1", 80))
     ```
+
+---
+
+#### Day 16: Automated TCP Port Scanner
+* **Date:** August 2, 2026
+* **What I Did:** Combined loops, sockets, and error handling to build an automated TCP port scanner that sweeps through target ports and identifies active services.
+* **Key Concept:** Using socket connection checks programmatically allows security professionals to map network attack surfaces and audit open ports.
+* **Code Snippet:**
+    ```python
+    result = scanner_socket.connect_ex((target_host, port))
+    if result == 0:
+        print("Port is open!")
+    ```
