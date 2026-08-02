@@ -193,3 +193,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if result == 0:
         print("Port is open!")
     ```
+
+---
+
+#### Day 17: Multi-Threaded Port Scanner
+* **Date:** August 2, 2026
+* **What I Did:** Implemented Python's `threading` library to execute concurrent port scans, dramatically increasing execution speed.
+* **Key Concept:** Multithreading allows security scripts to perform multiple network requests simultaneously rather than waiting for each connection sequentially.
+* **Code Snippet:**
+    ```python
+    t = threading.Thread(target=scan_port, args=(port,))
+    t.start()
+    ```
