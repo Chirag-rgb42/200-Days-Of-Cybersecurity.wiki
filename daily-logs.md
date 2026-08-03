@@ -205,3 +205,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     t = threading.Thread(target=scan_port, args=(port,))
     t.start()
     ```
+
+---
+
+#### Day 18: Network Packet Sniffing & Raw Sockets
+* **Date:** August 3, 2026
+* **What I Did:** Explored network packet sniffing concepts using Python raw sockets (`SOCK_RAW`) to capture live data packets at the network layer.
+* **Key Concept:** Raw sockets bypass normal TCP/UDP protocol stacks to inspect raw network frames, serving as the foundational mechanism behind packet analyzers and intrusion detection systems.
+* **Code Snippet:**
+    ```python
+    sniffer = socket.socket(socket.AF_INET, socket.SOCK_RAW, socket.IPPROTO_IP)
+    sniffer.setsockopt(socket.IPPROTO_IP, socket.IP_HDRINCL, 1)
+    ```
