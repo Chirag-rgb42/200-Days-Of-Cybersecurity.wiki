@@ -217,3 +217,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     sniffer = socket.socket(socket.AF_INET, socket.SOCK_RAW, socket.IPPROTO_IP)
     sniffer.setsockopt(socket.IPPROTO_IP, socket.IP_HDRINCL, 1)
     ```
+
+---
+
+#### Day 19: IP Header Packet Parsing
+* **Date:** August 4, 2026
+* **What I Did:** Built an IP header packet parser using Python's `struct` module to unpack binary network data into readable fields like source IP, destination IP, and TTL.
+* **Key Concept:** Packet parsing allows security tools to inspect raw network traffic byte by byte to extract valuable metadata for intrusion analysis.
+* **Code Snippet:**
+    ```python
+    unpacked_data = struct.unpack('!BBHHHBBH4s4s', packet_bytes[:20])
+    src_ip = socket.inet_ntoa(unpacked_data[8])
+    ```
