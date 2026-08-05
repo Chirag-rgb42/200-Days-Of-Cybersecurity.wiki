@@ -229,3 +229,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     unpacked_data = struct.unpack('!BBHHHBBH4s4s', packet_bytes[:20])
     src_ip = socket.inet_ntoa(unpacked_data[8])
     ```
+
+---
+
+#### Day 20: Behavioral Traffic Anomaly & SYN Flood Detector
+* **Date:** August 5, 2026
+* **What I Did:** Built a behavioral monitoring script in Python to track connection requests per source IP and trigger alerts when traffic volumes exceed safety thresholds.
+* **Key Concept:** Defensive monitoring relies heavily on state tracking and behavioral thresholds rather than just single-packet inspection to catch potential denial-of-service (DoS) activities.
+* **Code Snippet:**
+    ```python
+    ip_connection_counts[src_ip] += 1
+    if ip_connection_counts[src_ip] > THRESHOLD:
+        print(f"🚨 [ALERT]: Potential SYN Flood detected from {src_ip}!")
+    ```
