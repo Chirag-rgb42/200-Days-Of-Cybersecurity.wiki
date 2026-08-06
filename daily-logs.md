@@ -242,3 +242,17 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if ip_connection_counts[src_ip] > THRESHOLD:
         print(f"🚨 [ALERT]: Potential SYN Flood detected from {src_ip}!")
     ```
+
+---
+
+#### Day 21: File Integrity Monitor (FIM)
+* **Date:** August 6, 2026
+* **What I Did:** Built a File Integrity Monitor in Python using SHA-256 cryptographic hashing to detect unauthorized modifications to critical system files.
+* **Key Concept:** File integrity monitoring is a core defensive control used to spot tampering, malware installation, or unauthorized configuration changes by tracking hash discrepancies against a known baseline.
+* **Code Snippet:**
+    ```python
+    sha256_hash = hashlib.sha256()
+    with open(filepath, "rb") as f:
+        sha256_hash.update(f.read())
+    current_hash = sha256_hash.hexdigest()
+    ```
