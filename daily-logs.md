@@ -256,3 +256,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         sha256_hash.update(f.read())
     current_hash = sha256_hash.hexdigest()
     ```
+
+---
+
+#### Day 22: Password Strength & Hashing Auditor
+* **Date:** August 7, 2026
+* **What I Did:** Built a Python tool to evaluate password complexity using regular expressions and generate secure SHA-256 hashes for credential storage demonstration.
+* **Key Concept:** Enforcing strict password policies and utilizing one-way cryptographic hashing are foundational controls for preventing credential stuffing and brute-force attacks.
+* **Code Snippet:**
+    ```python
+    if re.search(r"[A-Z]", password) and len(password) >= 12:
+        score += 2
+    hashed_value = hashlib.sha256(password.encode('utf-8')).hexdigest()
+    ```
