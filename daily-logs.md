@@ -269,3 +269,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         score += 2
     hashed_value = hashlib.sha256(password.encode('utf-8')).hexdigest()
     ```
+
+---
+
+#### Day 23: Security Log Parser & Brute-Force Detector
+* **Date:** August 8, 2026
+* **What I Did:** Built a log parsing tool in Python to read authentication logs, extract source IP addresses from failed login entries, and flag potential brute-force attacks.
+* **Key Concept:** Automated log analysis allows security analysts to sift through thousands of event lines rapidly to detect malicious activities and unauthorized access patterns.
+* **Code Snippet:**
+    ```python
+    if "FAILED password" in line:
+        ip_address = line.strip().split()[-1]
+        failed_attempts[ip_address] += 1
+    ```
