@@ -282,3 +282,14 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         ip_address = line.strip().split()[-1]
         failed_attempts[ip_address] += 1
     ```
+
+---
+
+#### Day 24: Threat Intelligence IP Reputation Checker
+* **Date:** August 9, 2026
+* **What I Did:** Built a mock threat intelligence integration script in Python to query IP reputation statuses and community attack reports.
+* **Key Concept:** Integrating threat intelligence APIs into security monitoring tools provides vital external context to internal log alerts, helping analysts prioritize high-risk threats.
+* **Code Snippet:**
+    ```python
+    intel_data = mock_threat_intel_db.get(ip_address, {"status": "Unknown", "reports": 0})
+    ```
