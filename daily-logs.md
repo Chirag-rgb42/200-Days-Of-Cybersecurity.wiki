@@ -293,3 +293,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     ```python
     intel_data = mock_threat_intel_db.get(ip_address, {"status": "Unknown", "reports": 0})
     ```
+
+---
+
+#### Day 25: Service Banner Grabbing
+* **Date:** August 10, 2026
+* **What I Did:** Built a Python banner grabber tool using sockets to connect to network services and extract software version metadata.
+* **Key Concept:** Banner grabbing is an essential reconnaissance technique used to identify underlying service versions and spot outdated or vulnerable software configurations.
+* **Code Snippet:**
+    ```python
+    sock.connect((ip, port))
+    banner = sock.recv(1024).decode('utf-8', errors='ignore').strip()
+    ```
