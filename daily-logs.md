@@ -305,3 +305,18 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     sock.connect((ip, port))
     banner = sock.recv(1024).decode('utf-8', errors='ignore').strip()
     ```
+
+---
+
+#### Day 26: HTTP Security Header Analyzer
+* **Date:** August 11, 2026
+* **What I Did:** Built a web security auditing script in Python to inspect HTTP response headers and check for critical controls like HSTS, CSP, and X-Frame-Options.
+* **Key Concept:** HTTP security headers are crucial defenses implemented at the server level to protect web applications against client-side attacks like XSS, clickjacking, and protocol downgrade exploits.
+* **Code Snippet:**
+    ```python
+    req = urllib.request.Request(url, headers={'User-Agent': 'SecurityAuditBot/1.0'})
+    with urllib.request.urlopen(req) as response:
+        headers = response.headers
+        if 'Content-Security-Policy' in headers:
+            print("CSP is present!")
+    ```
