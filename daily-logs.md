@@ -320,3 +320,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         if 'Content-Security-Policy' in headers:
             print("CSP is present!")
     ```
+
+---
+
+#### Day 27: Web Directory Brute-Forcer & Content Discovery
+* **Date:** August 12, 2026
+* **What I Did:** Built a content discovery tool in Python using `urllib` to iterate through common path wordlists and analyze HTTP response status codes.
+* **Key Concept:** Web directory enumeration helps security professionals identify forgotten or hidden administrative panels, configuration files, and backup paths during authorized security assessments.
+* **Code Snippet:**
+    ```python
+    full_url = f"{url}/{path}"
+    req = urllib.request.Request(full_url, headers={'User-Agent': 'SecurityAuditBot/1.0'})
+    response = urllib.request.urlopen(req)
+    ```
