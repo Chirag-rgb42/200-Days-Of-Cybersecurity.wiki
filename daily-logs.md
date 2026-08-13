@@ -333,3 +333,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     req = urllib.request.Request(full_url, headers={'User-Agent': 'SecurityAuditBot/1.0'})
     response = urllib.request.urlopen(req)
     ```
+
+---
+
+#### Day 28: SQL Injection (SQLi) Pattern Detector
+* **Date:** August 13, 2026
+* **What I Did:** Built an input validation script in Python using regular expressions to detect common SQL injection signatures and malicious query patterns.
+* **Key Concept:** SQL injection exploits unvalidated user input to manipulate database commands. Defensive filters rely on pattern matching and strict input validation to catch attacks at the application perimeter.
+* **Code Snippet:**
+    ```python
+    sql_patterns = [r"(\%27)|(\')", r"(\bOR\b.*=)", r"(\bUNION\b.*\bSELECT\b)"]
+    if re.search(pattern, user_input, re.IGNORECASE):
+        print("Potential SQL Injection detected!")
+    ```
