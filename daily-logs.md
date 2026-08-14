@@ -346,3 +346,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if re.search(pattern, user_input, re.IGNORECASE):
         print("Potential SQL Injection detected!")
     ```
+
+---
+
+#### Day 29: Cross-Site Scripting (XSS) Pattern Detector
+* **Date:** August 14, 2026
+* **What I Did:** Built a web input sanitization script in Python using regular expressions to detect common Cross-Site Scripting (XSS) signatures and injection vectors.
+* **Key Concept:** XSS targets browser execution by injecting unauthorized scripts into web app outputs. Defensive layers rely on robust pattern filters and proper data encoding.
+* **Code Snippet:**
+    ```python
+    xss_patterns = [r"<script.*?>.*?</script.*?>", r"javascript:", r"onerror\s*="]
+    if re.search(pattern, user_input, re.IGNORECASE):
+        print("Potential XSS pattern detected!")
+    ```
