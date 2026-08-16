@@ -373,3 +373,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     elif check_xss(payload):
         print("XSS detected!")
     ```
+
+---
+
+#### Day 31: Hardcoded Secrets & API Key Detector
+* **Date:** August 16, 2026
+* **What I Did:** Built a source code auditing script in Python using regular expressions to detect hardcoded passwords, API keys, and cloud credentials.
+* **Key Concept:** DevSecOps security tools scan source code repositories prior to deployment to prevent accidental credential leaks and enforce safe environment variable configurations.
+* **Code Snippet:**
+    ```python
+    secret_patterns = [r"password\s*=\s*['\"].*?['\"]", r"AKIA[0-9A-Z]{16}"]
+    if re.search(pattern, line, re.IGNORECASE):
+        findings.append((line_num, line.strip()))
+    ```
