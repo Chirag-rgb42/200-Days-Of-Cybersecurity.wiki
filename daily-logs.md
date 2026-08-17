@@ -386,3 +386,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if re.search(pattern, line, re.IGNORECASE):
         findings.append((line_num, line.strip()))
     ```
+
+---
+
+#### Day 32: Software Composition Analysis (SCA) & Dependency Auditor
+* **Date:** August 17, 2026
+* **What I Did:** Built a dependency auditing script in Python to scan project requirements against a mock vulnerability database and flag outdated packages tied to known CVEs.
+* **Key Concept:** Software Composition Analysis (SCA) is a vital DevSecOps control used to secure third-party open-source components before code reaches production.
+* **Code Snippet:**
+    ```python
+    if vulnerability_database[name]["vulnerable_version"] == version:
+        print(f"🚨 [ALERT]: Vulnerable package found: {name} | CVE: {cve}")
+    ```
