@@ -410,3 +410,17 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if current_value != expected_value:
         print(f"Misconfiguration detected in {setting}: {rule['risk']}")
     ```
+
+---
+
+#### Day 34: Dockerfile Security Misconfiguration Auditor
+* **Date:** August 19, 2026
+* **What I Did:** Built a container security auditing script in Python to scan Dockerfiles for common security anti-patterns like root execution and mutable tags.
+* **Key Concept:** Container hardening ensures that applications running in isolated environments adhere to least-privilege principles and secure build practices.
+* **Code Snippet:**
+    ```python
+    if "FROM" in line_str and ":latest" in line_str:
+        print("Warning: Uses ':latest' tag.")
+    elif "USER root" in line_str:
+        print("High Risk: Container runs as root.")
+    ```
