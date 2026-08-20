@@ -424,3 +424,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     elif "USER root" in line_str:
         print("High Risk: Container runs as root.")
     ```
+
+---
+
+#### Day 35: GitHub Actions CI/CD Workflow Security Auditor
+* **Date:** August 20, 2026
+* **What I Did:** Built a CI/CD pipeline auditing script in Python to scan YAML workflow files for dangerous triggers like `pull_request_target` and insecure secret handling.
+* **Key Concept:** Securing CI/CD pipelines prevents malicious actors from exploiting automated build runners to steal repository secrets or gain unauthorized write access.
+* **Code Snippet:**
+    ```python
+    if "pull_request_target:" in content:
+        print("High Risk: Workflow uses pull_request_target trigger.")
+    ```
