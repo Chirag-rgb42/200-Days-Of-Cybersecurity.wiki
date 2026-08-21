@@ -436,3 +436,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if "pull_request_target:" in content:
         print("High Risk: Workflow uses pull_request_target trigger.")
     ```
+
+---
+
+#### Day 36: Failed Login Bruteforce Detector
+* **Date:** August 21, 2026
+* **What I Did:** Built a log analysis script in Python to parse authentication logs, track failed login frequencies per IP address, and flag potential brute-force attacks.
+* **Key Concept:** Security Information and Event Management (SIEM) systems use threshold-based detection rules to identify automated credential attacks from server log streams.
+* **Code Snippet:**
+    ```python
+    if "Failed login" in log:
+        ip_address = log.split("from")[-1].strip()
+        failed_attempts[ip_address] = failed_attempts.get(ip_address, 0) + 1
+    ```
