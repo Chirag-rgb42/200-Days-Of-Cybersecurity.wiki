@@ -449,3 +449,17 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         ip_address = log.split("from")[-1].strip()
         failed_attempts[ip_address] = failed_attempts.get(ip_address, 0) + 1
     ```
+
+---
+
+---
+
+#### Day 37: Web Server Access Log Anomaly Detector
+* **Date:** August 22, 2026
+* **What I Did:** Built a web log analysis script in Python to parse HTTP access logs, count 4xx error responses per IP address, and detect automated reconnaissance or directory scanning.
+* **Key Concept:** Monitoring spikes in HTTP client errors (like 404 Not Found and 403 Forbidden) allows security teams to catch attackers probing applications during the reconnaissance phase.
+* **Code Snippet:**
+    ```python
+    if status_code.startswith("4"):
+        error_counts[ip] = error_counts.get(ip, 0) + 1
+    ```
