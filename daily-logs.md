@@ -463,3 +463,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if status_code.startswith("4"):
         error_counts[ip] = error_counts.get(ip, 0) + 1
     ```
+
+---
+
+#### Day 38: Suspicious User-Agent & Bot Log Analyzer
+* **Date:** August 23, 2026
+* **What I Did:** Built a log analysis script in Python to parse HTTP access logs and detect automated scanning tools, scripts, and vulnerability scanners through User-Agent signatures.
+* **Key Concept:** Attackers and automated scanners often leave recognizable signatures in HTTP User-Agent headers, allowing SIEM tools to filter out unauthorized traffic.
+* **Code Snippet:**
+    ```python
+    suspicious_ua_patterns = [r"python-requests", r"sqlmap", r"curl", r"nikto"]
+    if re.search(pattern, user_agent, re.IGNORECASE):
+        findings.append((ip, user_agent, pattern))
+    ```
