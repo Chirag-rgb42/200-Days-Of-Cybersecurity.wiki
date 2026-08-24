@@ -476,3 +476,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if re.search(pattern, user_agent, re.IGNORECASE):
         findings.append((ip, user_agent, pattern))
     ```
+
+
+---
+
+#### Day 39: Mini SIEM Log Aggregator & Threat Dashboard
+* **Date:** August 24, 2026
+* **What I Did:** Built a centralized SIEM log aggregation script in Python to ingest multi-source logs, correlate security events, and output a unified threat metrics dashboard.
+* **Key Concept:** Centralized SIEM platforms combine authentication logs, web access logs, and tool signatures to give analysts a complete picture of ongoing threat campaigns.
+* **Code Snippet:**
+    ```python
+    events, logins, errors, bots, ips = run_siem_analysis(enterprise_logs)
+    print(f"Total Events: {events} | Flagged IPs: {list(ips)}")
+    ```
