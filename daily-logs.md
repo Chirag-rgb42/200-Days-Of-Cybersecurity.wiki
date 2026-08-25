@@ -489,3 +489,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     events, logins, errors, bots, ips = run_siem_analysis(enterprise_logs)
     print(f"Total Events: {events} | Flagged IPs: {list(ips)}")
     ```
+
+---
+
+#### Day 40: IOC Hash & IP Reputation Scanner
+* **Date:** August 25, 2026
+* **What I Did:** Built a threat intelligence matching script in Python to scan internal system artifacts (IPs and file hashes) against a simulated IOC database.
+* **Key Concept:** Threat intelligence feeds provide real-time indicators of compromise, allowing automated security tools to detect known malicious actors and malware variants across infrastructure.
+* **Code Snippet:**
+    ```python
+    if artifact_type == "ip" and value in feed["ips"]:
+        print(f"Malicious IP match found: {value}")
+    ```
