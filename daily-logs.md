@@ -501,3 +501,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if artifact_type == "ip" and value in feed["ips"]:
         print(f"Malicious IP match found: {value}")
     ```
+
+---
+
+#### Day 41: Malware Signature & String Matcher
+* **Date:** August 26, 2026
+* **What I Did:** Built a Python endpoint security script using regular expressions to simulate YARA-style malware signature matching and string detection.
+* **Key Concept:** Malware analysis tools use signature rules to scan files for known malicious strings, obfuscation patterns, and ransom notes across endpoint file systems.
+* **Code Snippet:**
+    ```python
+    for sig in signatures:
+        if re.search(sig, content, re.IGNORECASE):
+            matches_found.append((malware_name, sig))
+    ```
