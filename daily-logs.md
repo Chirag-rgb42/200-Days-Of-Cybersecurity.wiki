@@ -514,3 +514,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         if re.search(sig, content, re.IGNORECASE):
             matches_found.append((malware_name, sig))
     ```
+
+---
+
+#### Day 42: Suspicious Process Execution Monitor
+* **Date:** August 27, 2026
+* **What I Did:** Built an endpoint security script in Python to parse process execution telemetry and detect malicious "Living off the Land" command-line abuse (like encoded PowerShell and Certutil downloads).
+* **Key Concept:** Monitoring process creation telemetry helps security teams catch attackers abusing native operating system tools for payload delivery and execution.
+* **Code Snippet:**
+    ```python
+    suspicious_cmd_patterns = [r"-enc\b", r"certutil\.exe.*-urlcache"]
+    if re.search(pattern, log, re.IGNORECASE):
+        alerts.append((log, pattern))
+    ```
