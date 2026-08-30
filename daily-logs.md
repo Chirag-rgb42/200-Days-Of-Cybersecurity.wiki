@@ -527,3 +527,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if re.search(pattern, log, re.IGNORECASE):
         alerts.append((log, pattern))
     ```
+
+---
+
+#### Day 43: Startup Persistence Mechanism Auditor
+* **Date:** August 30, 2026
+* **What I Did:** Built an endpoint security script in Python to audit system startup persistence locations (registry keys and startup folders) against a whitelisted application baseline.
+* **Key Concept:** Threat actors use startup persistence mechanisms to ensure their malware or backdoors survive system reboots, making automated persistence auditing crucial for endpoint defense.
+* **Code Snippet:**
+    ```python
+    if path not in whitelisted_paths:
+        print(f"Suspicious persistence mechanism found: {name} at {path}")
+    ```
