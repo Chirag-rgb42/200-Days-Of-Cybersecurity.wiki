@@ -539,3 +539,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if path not in whitelisted_paths:
         print(f"Suspicious persistence mechanism found: {name} at {path}")
     ```
+
+---
+
+#### Day 44: Suspicious DLL Module Loading Auditor
+* **Date:** August 31, 2026
+* **What I Did:** Built an endpoint security script in Python to audit process module load events (`ImageLoad` telemetry) and detect unauthorized or suspicious DLL loading.
+* **Key Concept:** Attackers use techniques like DLL sideloading and injection to force legitimate processes to execute untrusted code libraries, making module auditing essential for endpoint visibility.
+* **Code Snippet:**
+    ```python
+    is_trusted = any(path.startswith(td) for td in trusted_dirs)
+    if not is_trusted:
+        print(f"Suspicious module load detected: {dll_name} at {path}")
+    ```
