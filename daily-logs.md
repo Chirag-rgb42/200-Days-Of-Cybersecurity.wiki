@@ -552,3 +552,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not is_trusted:
         print(f"Suspicious module load detected: {dll_name} at {path}")
     ```
+
+---
+
+#### Day 45: Endpoint Outbound C2 Connection Monitor
+* **Date:** September 1, 2026
+* **What I Did:** Built an endpoint security script in Python to parse active process network connection logs and detect suspicious Command and Control (C2) communication patterns.
+* **Key Concept:** Monitoring outbound socket telemetry helps security teams catch malware beaconing to external servers over suspicious ports or known threat IP addresses.
+* **Code Snippet:**
+    ```python
+    if dest_ip in indicators["ips"] or port in indicators["ports"]:
+        print(f"C2 Alert: Suspicious network connection from {process} to {dest_ip}:{port}")
+    ```
