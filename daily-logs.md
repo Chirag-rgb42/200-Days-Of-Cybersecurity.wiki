@@ -564,3 +564,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if dest_ip in indicators["ips"] or port in indicators["ports"]:
         print(f"C2 Alert: Suspicious network connection from {process} to {dest_ip}:{port}")
     ```
+
+---
+
+#### Day 46: File Integrity Monitoring (FIM) Baseline Auditor
+* **Date:** September 2, 2026
+* **What I Did:** Built a File Integrity Monitoring script in Python to compute and compare cryptographic file hashes against a trusted baseline, detecting unauthorized system file modifications.
+* **Key Concept:** File Integrity Monitoring (FIM) uses hashing algorithms to track changes to sensitive system files and configurations, providing early detection of rootkits and tampering.
+* **Code Snippet:**
+    ```python
+    if current_hash != original_hash:
+        print(f"Tampering Alert: File modification detected in {filepath}")
+    ```
