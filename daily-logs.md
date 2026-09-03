@@ -576,3 +576,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if current_hash != original_hash:
         print(f"Tampering Alert: File modification detected in {filepath}")
     ```
+
+---
+
+#### Day 47: Network Packet Exfiltration & Anomaly Detector
+* **Date:** September 3, 2026
+* **What I Did:** Built a network forensics script in Python to parse packet traffic logs, track data transfer sizes, and detect potential data exfiltration events.
+* **Key Concept:** Network packet analysis allows security teams to identify anomalous data spikes and unauthorized outbound transfers during an incident investigation.
+* **Code Snippet:**
+    ```python
+    if size > size_threshold_bytes:
+        print(f"Exfiltration Alert: Large packet size from {src} to {dest}")
+    ```
