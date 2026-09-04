@@ -588,3 +588,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if size > size_threshold_bytes:
         print(f"Exfiltration Alert: Large packet size from {src} to {dest}")
     ```
+
+---
+
+#### Day 48: DNS Tunneling & Anomaly Detector
+* **Date:** September 4, 2026
+* **What I Did:** Built a network forensics script in Python to parse DNS query logs, measure subdomain lengths, and detect covert DNS tunneling and data exfiltration.
+* **Key Concept:** Attackers use DNS tunneling to bypass firewalls by encoding data inside query subdomains. Monitoring query lengths helps defenders catch this stealthy exfiltration vector.
+* **Code Snippet:**
+    ```python
+    if len(domain) > length_threshold:
+        print(f"DNS Tunneling Alert: Long query detected from {src}: {domain}")
+    ```
