@@ -600,3 +600,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if len(domain) > length_threshold:
         print(f"DNS Tunneling Alert: Long query detected from {src}: {domain}")
     ```
+
+---
+
+#### Day 49: TCP SYN Flood & DoS Detector
+* **Date:** September 5, 2026
+* **What I Did:** Built a network forensics script in Python to parse packet logs, track TCP SYN flag frequencies per source IP, and detect potential volumetric Denial of Service (DoS) attacks.
+* **Key Concept:** TCP SYN floods overwhelm server connection tables by initiating handshakes without completing them. Monitoring SYN packet ratios helps defenders catch DoS attempts early.
+* **Code Snippet:**
+    ```python
+    if pkt["flag"] == "SYN":
+        syn_counts[src] = syn_counts.get(src, 0) + 1
+    ```
