@@ -612,3 +612,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if pkt["flag"] == "SYN":
         syn_counts[src] = syn_counts.get(src, 0) + 1
     ```
+
+---
+
+#### Day 50: All-in-One Network Forensics & Traffic Auditor (Milestone 2 Capstone)
+* **Date:** September 6, 2026
+* **What I Did:** Built a comprehensive network forensics capstone script in Python to consolidate packet exfiltration tracking, DNS tunneling detection, and TCP SYN flood analysis into a unified security auditor.
+* **Key Concept:** Enterprise network monitoring requires unified pipelines that analyze multi-vector traffic simultaneously to catch complex exfiltration and denial-of-service campaigns.
+* **Code Snippet:**
+    ```python
+    exfil_total, dns_total, dos_total = run_network_audit(network_stream)
+    print(f"Total network anomalies detected: {exfil_total + dns_total + dos_total}")
+    ```
