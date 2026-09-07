@@ -624,3 +624,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     exfil_total, dns_total, dos_total = run_network_audit(network_stream)
     print(f"Total network anomalies detected: {exfil_total + dns_total + dos_total}")
     ```
+
+---
+
+#### Day 51: AWS S3 Bucket & IAM Misconfiguration Auditor
+* **Date:** September 7, 2026
+* **What I Did:** Built a cloud security script in Python to parse and audit simulated AWS S3 bucket access policies for public exposure risks and wildcard principals.
+* **Key Concept:** Misconfigured cloud storage permissions can expose sensitive enterprise data to the internet. Automated IAM and storage auditing helps prevent unauthorized exposure.
+* **Code Snippet:**
+    ```python
+    if principal == "*" or (isinstance(principal, dict) and principal.get("AWS") == "*"):
+        print(f"Critical Risk: S3 Bucket '{bucket}' is publicly exposed!")
+    ```
