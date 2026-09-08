@@ -636,3 +636,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if principal == "*" or (isinstance(principal, dict) and principal.get("AWS") == "*"):
         print(f"Critical Risk: S3 Bucket '{bucket}' is publicly exposed!")
     ```
+
+---
+
+#### Day 52: AWS CloudTrail Suspicious API Auditor
+* **Date:** September 8, 2026
+* **What I Did:** Built a cloud security script in Python to parse simulated AWS CloudTrail logs and detect high-risk administrative API calls (such as backdoor access key creation and logging disruption).
+* **Key Concept:** Monitoring CloudTrail management events allows security teams to identify compromised cloud accounts and privilege escalation attempts in real time.
+* **Code Snippet:**
+    ```python
+    if event_name in sensitive_events:
+        print(f"High-Risk Cloud Event: {event_name} performed by {username} from {source_ip}")
+    ```
