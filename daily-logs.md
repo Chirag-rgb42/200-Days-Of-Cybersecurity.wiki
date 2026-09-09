@@ -648,3 +648,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if event_name in sensitive_events:
         print(f"High-Risk Cloud Event: {event_name} performed by {username} from {source_ip}")
     ```
+
+---
+
+#### Day 53: Azure Storage Key & Secret Leak Auditor
+* **Date:** September 9, 2026
+* **What I Did:** Built a cloud security script in Python to scan source code and configuration files for hardcoded Azure storage account access keys and connection strings.
+* **Key Concept:** Secret sprawl in code repositories is a major entry point for cloud attackers. Automated scanning helps catch credentials before they reach production.
+* **Code Snippet:**
+    ```python
+    azure_key_pattern = r"AccountKey=[A-Za-z0-9+/=]{20,}"
+    if re.search(azure_key_pattern, content):
+        print(f"Secret Leak: Hardcoded Azure credential found in {path}")
+    ```
