@@ -661,3 +661,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if re.search(azure_key_pattern, content):
         print(f"Secret Leak: Hardcoded Azure credential found in {path}")
     ```
+
+---
+
+#### Day 54: Cloud Security Group & Firewall Ingress Auditor
+* **Date:** September 10, 2026
+* **What I Did:** Built a cloud security script in Python to parse simulated cloud security group rules and detect overly permissive inbound access to sensitive ports (SSH/RDP) from `0.0.0.0/0`.
+* **Key Concept:** Misconfigured cloud firewalls that expose administrative ports to the public internet are a leading entry point for brute-force attacks and cloud compromises.
+* **Code Snippet:**
+    ```python
+    if port in restricted_ports and cidr == "0.0.0.0/0":
+        print(f"Exposure Alert: Security Group '{group_name}' exposes port {port} to the world.")
+    ```
