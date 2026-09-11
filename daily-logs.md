@@ -673,3 +673,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if port in restricted_ports and cidr == "0.0.0.0/0":
         print(f"Exposure Alert: Security Group '{group_name}' exposes port {port} to the world.")
     ```
+
+---
+
+#### Day 55: Kubernetes RBAC Privilege Escalation Auditor
+* **Date:** September 11, 2026
+* **What I Did:** Built a container security script in Python to audit simulated Kubernetes RBAC policies and detect dangerous wildcard permissions granting access to secrets and pods.
+* **Key Concept:** Overly permissive Kubernetes role-based access control (RBAC) allows compromised pods to escalate privileges and compromise the entire cluster.
+* **Code Snippet:**
+    ```python
+    if "*" in verbs and ("secrets" in resources or "*" in resources):
+        print(f"Privilege Escalation Risk: Role '{role_name}' is dangerously permissive!")
+    ```
