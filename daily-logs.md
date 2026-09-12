@@ -685,3 +685,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if "*" in verbs and ("secrets" in resources or "*" in resources):
         print(f"Privilege Escalation Risk: Role '{role_name}' is dangerously permissive!")
     ```
+
+---
+
+#### Day 56: AWS EC2 Instance Metadata (IMDS) Security Auditor
+* **Date:** September 12, 2026
+* **What I Did:** Built a cloud security script in Python to audit AWS EC2 instance metadata service (IMDS) configurations and detect insecure IMDSv1 usage vulnerable to SSRF credential theft.
+* **Key Concept:** Insecure IMDSv1 configurations allow applications affected by Server-Side Request Forgery (SSRF) to read temporary IAM credentials from the local metadata IP address. Enforcing IMDSv2 mitigates this risk.
+* **Code Snippet:**
+    ```python
+    if endpoint == "enabled" and tokens == "optional":
+        print(f"Vulnerability Detected: Instance '{name}' uses insecure IMDSv1!")
+    ```
