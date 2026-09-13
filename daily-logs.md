@@ -697,3 +697,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if endpoint == "enabled" and tokens == "optional":
         print(f"Vulnerability Detected: Instance '{name}' uses insecure IMDSv1!")
     ```
+
+---
+
+#### Day 57: Multi-Cloud Security Posture & Compliance Auditor (Cloud Capstone)
+* **Date:** September 13, 2026
+* **What I Did:** Built a cloud security capstone script in Python to consolidate S3 public access checks, firewall ingress auditing, and IMDSv1 vulnerability detection into a unified compliance tool.
+* **Key Concept:** Cloud Security Posture Management (CSPM) tools automate multi-vector compliance checks to catch storage misconfigurations, network exposure, and metadata risks before exploitation.
+* **Code Snippet:**
+    ```python
+    s3_total, firewall_total, imds_total = audit_cloud_posture(cloud_infrastructure)
+    print(f"Total cloud misconfigurations found: {s3_total + firewall_total + imds_total}")
+    ```
