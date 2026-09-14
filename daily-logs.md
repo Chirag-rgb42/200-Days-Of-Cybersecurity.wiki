@@ -709,3 +709,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     s3_total, firewall_total, imds_total = audit_cloud_posture(cloud_infrastructure)
     print(f"Total cloud misconfigurations found: {s3_total + firewall_total + imds_total}")
     ```
+
+---
+
+#### Day 58: Threat Intelligence & IOC Feed Matcher
+* **Date:** September 14, 2026
+* **What I Did:** Built a threat intelligence script in Python to ingest malicious indicator feeds and cross-reference them against server access logs to detect active compromises.
+* **Key Concept:** Threat intelligence feeds supply known malicious indicators (IPs, domains, hashes) that security teams use to automate log correlation and threat hunting.
+* **Code Snippet:**
+    ```python
+    if client_ip in feed["malicious_ips"] or domain in feed["malicious_domains"]:
+        print(f"Threat Match Detected: Malicious indicator found for IP {client_ip}")
+    ```
