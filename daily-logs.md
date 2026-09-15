@@ -721,3 +721,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if client_ip in feed["malicious_ips"] or domain in feed["malicious_domains"]:
         print(f"Threat Match Detected: Malicious indicator found for IP {client_ip}")
     ```
+
+---
+
+#### Day 59: File Hash (SHA-256) Malware Threat Hunter
+* **Date:** September 15, 2026
+* **What I Did:** Built a threat hunting script in Python to scan simulated endpoint file system inventories against threat intelligence SHA-256 hash blacklists.
+* **Key Concept:** Cryptographic file hashes provide immutable digital fingerprints that allow security analysts to detect known malware regardless of filename modifications.
+* **Code Snippet:**
+    ```python
+    if file_hash in malicious_hashes:
+        print(f"Malware Threat Detected: Known malicious file hash matched at {path}")
+    ```
