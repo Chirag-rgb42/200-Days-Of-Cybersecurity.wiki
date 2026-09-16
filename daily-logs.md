@@ -733,3 +733,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if file_hash in malicious_hashes:
         print(f"Malware Threat Detected: Known malicious file hash matched at {path}")
     ```
+
+---
+
+#### Day 60: Living off the Land (LOLBins) Command-Line Threat Hunter
+* **Date:** September 16, 2026
+* **What I Did:** Built a threat hunting script in Python to scan endpoint process creation logs for malicious usage of Living off the Land binaries (LOLBins) like `certutil` and `powershell`.
+* **Key Concept:** Threat actors use built-in administrative tools to evade antivirus detection. Monitoring command-line telemetry helps security analysts catch LOLBin abuse and evasion tactics.
+* **Code Snippet:**
+    ```python
+    if sig["tool"] == proc and sig["indicator"].lower() in cmd.lower():
+        print(f"LOLBin Threat Detected: Suspicious administrative tool abuse by {proc}")
+    ```
