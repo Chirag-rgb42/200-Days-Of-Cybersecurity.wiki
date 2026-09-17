@@ -745,3 +745,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if sig["tool"] == proc and sig["indicator"].lower() in cmd.lower():
         print(f"LOLBin Threat Detected: Suspicious administrative tool abuse by {proc}")
     ```
+
+
+---
+
+#### Day 61: Rapid Host Triage & Volatile Data Collection Script
+* **Date:** September 17, 2026
+* **What I Did:** Built an Incident Response (IR) script in Python to automate host triage collection, scanning running processes, active network connections, and user sessions for compromise indicators.
+* **Key Concept:** During a security incident, capturing volatile system state before shutting down or rebooting is vital for preserving forensic evidence.
+* **Code Snippet:**
+    ```python
+    if pname in suspicious_indicators or port == 4444:
+        print(f"Triage Alert: High-risk anomaly indicator detected for process {pname}")
+    ```
