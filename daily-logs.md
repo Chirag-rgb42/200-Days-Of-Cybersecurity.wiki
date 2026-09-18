@@ -758,3 +758,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if pname in suspicious_indicators or port == 4444:
         print(f"Triage Alert: High-risk anomaly indicator detected for process {pname}")
     ```
+
+---
+
+#### Day 62: Windows Security Log Brute-Force Detector
+* **Date:** September 18, 2026
+* **What I Did:** Built a digital forensics and incident response script in Python to parse simulated Windows Security Event Logs (Event ID 4625) and detect brute-force and password-spraying attacks.
+* **Key Concept:** Monitoring failed authentication events and tracking attempt frequencies by source IP allows SOC analysts to spot unauthorized credential access attempts early.
+* **Code Snippet:**
+    ```python
+    if count >= threshold:
+        print(f"Brute-Force Alert: Multiple authentication failures detected from IP {ip}")
+    ```
