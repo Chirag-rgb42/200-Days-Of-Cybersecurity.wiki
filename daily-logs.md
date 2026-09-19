@@ -770,3 +770,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if count >= threshold:
         print(f"Brute-Force Alert: Multiple authentication failures detected from IP {ip}")
     ```
+
+---
+
+#### Day 63: Windows Registry Persistence Analyzer
+* **Date:** September 19, 2026
+* **What I Did:** Built a digital forensics script in Python to parse simulated Windows Registry Run Key hive exports and detect malicious startup persistence mechanisms.
+* **Key Concept:** Attackers establish persistence by hooking into registry startup keys so malware executes automatically upon reboot. Analyzing these paths helps DFIR analysts uncover hidden backdoors.
+* **Code Snippet:**
+    ```python
+    is_suspicious = any(indicator in path_lower for indicator in suspicious_path_indicators)
+    if is_suspicious:
+        print(f"Persistence Alert: Suspicious startup entry detected at {path}")
+    ```
