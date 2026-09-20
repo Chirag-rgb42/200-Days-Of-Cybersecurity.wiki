@@ -783,3 +783,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if is_suspicious:
         print(f"Persistence Alert: Suspicious startup entry detected at {path}")
     ```
+
+---
+
+#### Day 64: Browser History & Artifact Forensic Parser
+* **Date:** September 20, 2026
+* **What I Did:** Built a digital forensics script in Python to parse simulated web browser download history databases and flag malicious files and staging URLs.
+* **Key Concept:** Browser artifact analysis allows DFIR analysts to reconstruct how an attacker downloaded initial access payloads and tools onto a compromised workstation.
+* **Code Snippet:**
+    ```python
+    if danger == "DANGEROUS":
+        print(f"Forensic Alert: Malicious file download identified from {url}")
+    ```
