@@ -795,3 +795,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if danger == "DANGEROUS":
         print(f"Forensic Alert: Malicious file download identified from {url}")
     ```
+
+---
+
+#### Day 65: PowerShell History & Script Block Forensic Parser
+* **Date:** September 21, 2026
+* **What I Did:** Built a digital forensics script in Python to parse simulated PowerShell command history logs and detect malicious execution artifacts such as `IEX` downloads and encoded commands.
+* **Key Concept:** PowerShell telemetry provides deep visibility into post-exploitation activity. Analyzing command history and script block logs helps DFIR analysts reconstruct attacker actions.
+* **Code Snippet:**
+    ```python
+    matched_indicators = [ind for ind in suspicious_indicators if ind in cmd_lower]
+    if matched_indicators:
+        print(f"Forensic Alert: Suspicious PowerShell execution detected for user {user}")
+    ```
