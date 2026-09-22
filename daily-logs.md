@@ -808,3 +808,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if matched_indicators:
         print(f"Forensic Alert: Suspicious PowerShell execution detected for user {user}")
     ```
+
+---
+
+#### Day 66: Windows Scheduled Tasks Persistence Analyzer
+* **Date:** September 22, 2026
+* **What I Did:** Built a digital forensics script in Python to parse simulated Windows Scheduled Tasks inventory data and detect malicious persistence mechanisms hiding in task triggers.
+* **Key Concept:** Attackers use the Task Scheduler to ensure malware automatically executes upon system startup or logon. Auditing task action paths helps DFIR analysts uncover hidden backdoors.
+* **Code Snippet:**
+    ```python
+    is_suspicious = any(indicator in path_lower for indicator in suspicious_path_indicators)
+    if is_suspicious:
+        print(f"Persistence Alert: Suspicious scheduled task detected for {name}")
+    ```
