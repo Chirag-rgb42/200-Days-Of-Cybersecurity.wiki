@@ -821,3 +821,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if is_suspicious:
         print(f"Persistence Alert: Suspicious scheduled task detected for {name}")
     ```
+
+---
+
+#### Day 67: Network Traffic & C2 Beacon Detector
+* **Date:** September 23, 2026
+* **What I Did:** Built a network forensics script in Python to parse simulated firewall connection logs and detect suspicious outbound Command and Control (C2) traffic.
+* **Key Concept:** Monitoring outbound connection ports and data transfer volumes helps incident responders spot malware beaconing out to external infrastructure.
+* **Code Snippet:**
+    ```python
+    if port in suspicious_ports:
+        print(f"C2 Alert: Suspicious outbound network connection detected to {dst}:{port}")
+    ```
