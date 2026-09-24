@@ -833,3 +833,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if port in suspicious_ports:
         print(f"C2 Alert: Suspicious outbound network connection detected to {dst}:{port}")
     ```
+
+---
+
+#### Day 68: DFIR Incident Timeline Chronological Correlator
+* **Date:** September 24, 2026
+* **What I Did:** Built a digital forensics script in Python to merge multi-artifact logs (browser history, process execution, registry persistence, and firewall traffic) into a unified chronological timeline.
+* **Key Concept:** Timeline analysis allows incident responders to stitch together disparate evidence sources to reconstruct the complete lifecycle of a cyber attack.
+* **Code Snippet:**
+    ```python
+    sorted_timeline = sorted(evidence, key=lambda x: x["timestamp"])
+    for event in sorted_timeline:
+        print(f"Time: {event['timestamp']} | Source: {event['source']}")
+    ```
