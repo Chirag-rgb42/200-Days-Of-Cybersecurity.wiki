@@ -846,3 +846,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     for event in sorted_timeline:
         print(f"Time: {event['timestamp']} | Source: {event['source']}")
     ```
+
+---
+
+#### Day 69: Automated Incident Response Containment Playbook
+* **Date:** September 25, 2026
+* **What I Did:** Built an Incident Response automation script in Python to execute rapid containment playbooks—terminating malicious processes, isolating network hosts, disabling compromised accounts, and blocking C2 IPs.
+* **Key Concept:** Minimizing Mean Time to Contain (MTTC) is critical during an active breach. Automating standard containment playbooks prevents attackers from moving laterally.
+* **Code Snippet:**
+    ```python
+    print(f"Action 1: Terminating malicious process '{incident['threat_process']}' (PID: {incident['process_pid']})...")
+    print(f"Action 2: Isolating host '{incident['compromised_host']}' from network...")
+    ```
