@@ -858,3 +858,17 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     print(f"Action 1: Terminating malicious process '{incident['threat_process']}' (PID: {incident['process_pid']})...")
     print(f"Action 2: Isolating host '{incident['compromised_host']}' from network...")
     ```
+
+---
+
+#### Day 70: Automated Port Scanner & Service Banner Grabbing Tool
+* **Date:** September 26, 2026
+* **What I Did:** Built a vulnerability assessment script in Python to scan target ports, check connectivity, and extract service version banners for security auditing.
+* **Key Concept:** Port scanning and banner grabbing are foundational techniques for asset discovery, allowing security analysts to identify outdated software versions and potential vulnerabilities.
+* **Code Snippet:**
+    ```python
+    result = sock.connect_ex((host, port))
+    if result == 0:
+        banner = sock.recv(1024).decode().strip()
+        print(f"Port {port} is open with banner: {banner}")
+    ```
