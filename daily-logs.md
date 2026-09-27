@@ -872,3 +872,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         banner = sock.recv(1024).decode().strip()
         print(f"Port {port} is open with banner: {banner}")
     ```
+
+---
+
+#### Day 71: Automated CVE Banner Matcher & Vulnerability Assessor
+* **Date:** September 27, 2026
+* **What I Did:** Built a vulnerability management script in Python to cross-reference service version banners against a simulated CVE database, automatically identifying high-risk software flaws.
+* **Key Concept:** Automated CVE matching enables security auditors to rapidly assess risk exposure and prioritize patching across enterprise assets without running active exploits.
+* **Code Snippet:**
+    ```python
+    if banner in vuln_db:
+        cve_info = vuln_db[banner]
+        print(f"Vulnerability Detected: {cve_info['cve']} ({cve_info['severity']})")
+    ```
