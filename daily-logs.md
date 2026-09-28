@@ -885,3 +885,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         cve_info = vuln_db[banner]
         print(f"Vulnerability Detected: {cve_info['cve']} ({cve_info['severity']})")
     ```
+
+---
+
+#### Day 72: Automated Web Directory & Content Discovery Fuzzer
+* **Date:** September 28, 2026
+* **What I Did:** Built a web application reconnaissance script in Python to fuzz target URLs with common directory wordlists and analyze HTTP status codes for hidden endpoints.
+* **Key Concept:** Content discovery and fuzzing help penetration testers uncover hidden administrative panels, configuration files, and backup archives that could introduce severe security risks.
+* **Code Snippet:**
+    ```python
+    status_code = responses.get(path, 404)
+    if status_code in [200, 403]:
+        print(f"Discovered endpoint: {full_url} with status {status_code}")
+    ```
