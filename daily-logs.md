@@ -898,3 +898,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if status_code in [200, 403]:
         print(f"Discovered endpoint: {full_url} with status {status_code}")
     ```
+
+---
+
+#### Day 73: Automated SQL Injection (SQLi) Vulnerability Scanner
+* **Date:** September 29, 2026
+* **What I Did:** Built a web vulnerability assessment script in Python to test input parameters against common SQL injection payloads and detect insecure database query handling.
+* **Key Concept:** SQL Injection allows attackers to manipulate backend database queries through unsanitized inputs. Identifying these flaws helps developers enforce prepared statements.
+* **Code Snippet:**
+    ```python
+    if any(p in value for p in ["' OR '1'='1", "1=1 --"]):
+        print(f"Vulnerability Detected: SQL Injection in parameter {param}")
+    ```
