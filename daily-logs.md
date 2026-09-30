@@ -910,3 +910,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if any(p in value for p in ["' OR '1'='1", "1=1 --"]):
         print(f"Vulnerability Detected: SQL Injection in parameter {param}")
     ```
+
+---
+
+#### Day 74: Automated Cross-Site Scripting (XSS) Vulnerability Scanner
+* **Date:** September 30, 2026
+* **What I Did:** Built a web vulnerability assessment script in Python to test form parameters against common Cross-Site Scripting (XSS) payloads and detect unescaped output rendering.
+* **Key Concept:** XSS vulnerabilities occur when applications echo user input without proper encoding, allowing malicious scripts to execute in client browsers. Identifying these flaws helps enforce output sanitization.
+* **Code Snippet:**
+    ```python
+    if any(payload in value for payload in ["<script>", "onerror="]):
+        print(f"Vulnerability Detected: XSS reflection in parameter {param}")
+    ```
