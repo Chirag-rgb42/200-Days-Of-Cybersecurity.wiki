@@ -922,3 +922,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if any(payload in value for payload in ["<script>", "onerror="]):
         print(f"Vulnerability Detected: XSS reflection in parameter {param}")
     ```
+
+---
+
+#### Day 75: Automated HTTP Security Headers Audit Scanner
+* **Date:** September 30, 2026
+* **What I Did:** Built a web application security auditing script in Python to check server response headers for missing defensive controls like CSP, HSTS, and X-Frame-Options.
+* **Key Concept:** HTTP security headers instruct browsers to enforce security boundaries. Auditing these headers helps security engineers spot misconfigurations that expose users to browser-based attacks.
+* **Code Snippet:**
+    ```python
+    for req_header in required_security_headers:
+        if req_header not in headers:
+            missing_headers.append(req_header)
+    ```
