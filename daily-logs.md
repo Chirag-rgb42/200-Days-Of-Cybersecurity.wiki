@@ -935,3 +935,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         if req_header not in headers:
             missing_headers.append(req_header)
     ```
+
+---
+
+#### Day 76: Automated Directory Traversal (LFI) Scanner
+* **Date:** October 1, 2026
+* **What I Did:** Built a web vulnerability assessment script in Python to test input parameters against path traversal payloads (`../`) and detect Local File Inclusion (LFI) flaws.
+* **Key Concept:** Directory traversal vulnerabilities allow attackers to bypass file access controls and read sensitive operating system files due to unsanitized input paths.
+* **Code Snippet:**
+    ```python
+    if ".." in value and ("/etc/" in value or "Windows" in value):
+        print(f"Vulnerability Detected: LFI exposure in parameter {param}")
+    ```
