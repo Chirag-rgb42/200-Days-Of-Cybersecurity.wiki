@@ -947,3 +947,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if ".." in value and ("/etc/" in value or "Windows" in value):
         print(f"Vulnerability Detected: LFI exposure in parameter {param}")
     ```
+
+---
+
+#### Day 77: Automated OS Command Injection Vulnerability Scanner
+* **Date:** October 3, 2026
+* **What I Did:** Built a web vulnerability assessment script in Python to test input parameters against shell metacharacters and detect OS Command Injection flaws.
+* **Key Concept:** OS Command Injection occurs when user data is passed directly to a system shell, allowing attackers to achieve remote code execution (RCE).
+* **Code Snippet:**
+    ```python
+    if any(char in value for char in [";", "&", "|", "`"]):
+        print(f"Vulnerability Detected: Command injection in parameter {param}")
+    ```
