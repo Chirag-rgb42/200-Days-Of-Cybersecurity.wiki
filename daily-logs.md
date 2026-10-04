@@ -959,3 +959,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if any(char in value for char in [";", "&", "|", "`"]):
         print(f"Vulnerability Detected: Command injection in parameter {param}")
     ```
+
+---
+
+#### Day 78: Automated CORS Misconfiguration Auditor
+* **Date:** October 4, 2026
+* **What I Did:** Built a web application security auditing script in Python to test API responses for dangerous Cross-Origin Resource Sharing (CORS) misconfigurations, such as reflected arbitrary origins with credentials enabled.
+* **Key Concept:** Improper CORS implementation allows malicious third-party websites to read sensitive user data and API responses via authorized browser sessions.
+* **Code Snippet:**
+    ```python
+    if acao == origin and acac.lower() == "true":
+        print("Vulnerability Detected: Critical CORS Misconfiguration (Arbitrary Origin Reflection with Credentials)")
+    ```
