@@ -971,3 +971,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if acao == origin and acac.lower() == "true":
         print("Vulnerability Detected: Critical CORS Misconfiguration (Arbitrary Origin Reflection with Credentials)")
     ```
+
+---
+
+#### Day 79: Automated Server-Side Request Forgery (SSRF) Vulnerability Scanner
+* **Date:** October 5, 2026
+* **What I Did:** Built a web application security script in Python to test URL fetcher parameters against internal IP addresses and cloud metadata endpoints to detect SSRF flaws.
+* **Key Concept:** SSRF vulnerabilities allow attackers to coerce backend servers into making unauthorized requests to internal infrastructure or metadata services.
+* **Code Snippet:**
+    ```python
+    if any(indicator in value for indicator in ssrf_indicators):
+        print(f"Vulnerability Detected: SSRF exposure in parameter {param}")
+    ```
