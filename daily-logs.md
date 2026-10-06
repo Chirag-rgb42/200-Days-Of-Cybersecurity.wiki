@@ -983,3 +983,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if any(indicator in value for indicator in ssrf_indicators):
         print(f"Vulnerability Detected: SSRF exposure in parameter {param}")
     ```
+
+---
+
+#### Day 80: Automated XML External Entity (XXE) Vulnerability Scanner
+* **Date:** October 6, 2026
+* **What I Did:** Built a web application security script in Python to test XML payload requests against dangerous DOCTYPE and external entity definitions to detect XXE flaws.
+* **Key Concept:** XXE vulnerabilities occur when XML parsers improperly evaluate external entity references, allowing attackers to read local files or trigger SSRF.
+* **Code Snippet:**
+    ```python
+    if any(ind in payload_lower for ind in ["<!entity", "system 'file://"]):
+        print(f"Vulnerability Detected: XXE flaw in endpoint {endpoint}")
+    ```
