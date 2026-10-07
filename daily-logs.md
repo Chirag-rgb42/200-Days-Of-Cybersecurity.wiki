@@ -995,3 +995,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if any(ind in payload_lower for ind in ["<!entity", "system 'file://"]):
         print(f"Vulnerability Detected: XXE flaw in endpoint {endpoint}")
     ```
+
+---
+
+#### Day 81: Automated IDOR (Insecure Direct Object Reference) Vulnerability Scanner
+* **Date:** October 7, 2026
+* **What I Did:** Built an API security assessment script in Python to test object identifiers across user session contexts and detect IDOR / BOLA vulnerabilities.
+* **Key Concept:** IDOR vulnerabilities occur when applications accept direct object references without verifying if the user has authorization to access that specific resource.
+* **Code Snippet:**
+    ```python
+    if session != owner:
+        print(f"Vulnerability Detected: IDOR flaw on endpoint {endpoint} for resource {req_id}")
+    ```
