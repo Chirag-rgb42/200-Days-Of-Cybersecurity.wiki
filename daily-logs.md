@@ -1007,3 +1007,17 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if session != owner:
         print(f"Vulnerability Detected: IDOR flaw on endpoint {endpoint} for resource {req_id}")
     ```
+
+---
+
+#### Day 82: Automated JWT Vulnerability & Weak Secret Auditor
+* **Date:** October 8, 2026
+* **What I Did:** Built an API security script in Python to audit JSON Web Tokens (JWTs) for unsecured algorithm settings (`none`) and weak symmetric signing keys.
+* **Key Concept:** JWT misconfigurations—such as accepting unsigned tokens or using guessable secrets—allow attackers to forge administrator credentials and bypass authentication.
+* **Code Snippet:**
+    ```python
+    if algo.lower() == "none":
+        print("Vulnerability Detected: Unsecured JWT algorithm 'none'")
+    elif secret in weak_secrets_wordlist:
+        print("Vulnerability Detected: Weak symmetric signing secret")
+    ```
