@@ -1021,3 +1021,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     elif secret in weak_secrets_wordlist:
         print("Vulnerability Detected: Weak symmetric signing secret")
     ```
+
+---
+
+#### Day 83: Automated CSRF Protection Auditor
+* **Date:** October 9, 2026
+* **What I Did:** Built a web application security auditing script in Python to test state-changing endpoints for anti-CSRF token validation and SameSite cookie attributes.
+* **Key Concept:** Cross-Site Request Forgery allows attackers to force authenticated users into executing unwanted actions. Auditing token requirements and cookie flags helps prevent these attacks.
+* **Code Snippet:**
+    ```python
+    if not token_present or samesite.lower() == "none":
+        print(f"Vulnerability Detected: Inadequate CSRF protection on {ep}")
+    ```
