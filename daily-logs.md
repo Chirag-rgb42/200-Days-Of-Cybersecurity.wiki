@@ -1033,3 +1033,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not token_present or samesite.lower() == "none":
         print(f"Vulnerability Detected: Inadequate CSRF protection on {ep}")
     ```
+
+---
+
+#### Day 84: Automated Mass Assignment Vulnerability Scanner
+* **Date:** October 10, 2026
+* **What I Did:** Built an API security assessment script in Python to test update request payloads for unauthorized parameter bindings and detect Mass Assignment (over-binding) flaws.
+* **Key Concept:** Mass assignment vulnerabilities occur when APIs blindly bind user input to database objects, allowing attackers to inject sensitive properties like admin flags or roles.
+* **Code Snippet:**
+    ```python
+    injected_sensitive_fields = [key for key in payload.keys() if key in sensitive_attributes]
+    if injected_sensitive_fields:
+        print("Vulnerability Detected: Mass Assignment over-binding flaw")
+    ```
