@@ -1046,3 +1046,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if injected_sensitive_fields:
         print("Vulnerability Detected: Mass Assignment over-binding flaw")
     ```
+
+---
+
+#### Day 85: Automated Rate Limiting & Brute-Force Vulnerability Scanner
+* **Date:** October 11, 2026
+* **What I Did:** Built an API security assessment script in Python to simulate rapid-fire request bursts and test authentication endpoints for missing rate-limiting controls.
+* **Key Concept:** Lack of rate limiting on login and MFA endpoints allows attackers to execute high-speed brute-force attacks and credential stuffing without restriction.
+* **Code Snippet:**
+    ```python
+    rate_limited = any(status == 429 for status in statuses)
+    if not rate_limited:
+        print("Vulnerability Detected: Missing Rate Limiting / Brute-Force Protection")
+    ```
