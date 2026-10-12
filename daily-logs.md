@@ -1059,3 +1059,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not rate_limited:
         print("Vulnerability Detected: Missing Rate Limiting / Brute-Force Protection")
     ```
+
+---
+
+#### Day 86: Automated Business Logic Flaw & Workflow Bypass Scanner
+* **Date:** October 13, 2026
+* **What I Did:** Built a web application security script in Python to audit multi-step transaction workflows for step-bypass and business logic state flaws.
+* **Key Concept:** Business logic vulnerabilities occur when applications trust client-side sequencing without enforcing strict server-side state validation, enabling workflow bypasses like skipping payments.
+* **Code Snippet:**
+    ```python
+    if "Subscription" in name and "payment_processed" not in prereqs:
+        print("Vulnerability Detected: Business Logic Workflow Bypass")
+    ```
