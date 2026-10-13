@@ -1071,3 +1071,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if "Subscription" in name and "payment_processed" not in prereqs:
         print("Vulnerability Detected: Business Logic Workflow Bypass")
     ```
+
+---
+
+#### Day 87: Automated Unrestricted File Upload Vulnerability Scanner
+* **Date:** October 13, 2026
+* **What I Did:** Built a web application security script in Python to test file upload endpoints against executable extensions and double-extension bypasses to detect unrestricted file upload flaws.
+* **Key Concept:** Unrestricted file uploads occur when applications fail to validate file types or store uploads within web-accessible directories, allowing attackers to deploy web shells for Remote Code Execution.
+* **Code Snippet:**
+    ```python
+    is_dangerous = any(filename.lower().endswith(ext) for ext in dangerous_extensions)
+    if is_dangerous:
+        print("Vulnerability Detected: Unrestricted File Upload Flaw")
+    ```
