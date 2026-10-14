@@ -1084,3 +1084,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if is_dangerous:
         print("Vulnerability Detected: Unrestricted File Upload Flaw")
     ```
+
+---
+
+#### Day 88: Automated Clickjacking (UI Redressing) Vulnerability Scanner
+* **Date:** October 14, 2026
+* **What I Did:** Built a web application security auditing script in Python to check server response headers for framing controls (`X-Frame-Options` and CSP `frame-ancestors`) to detect clickjacking flaws.
+* **Key Concept:** Clickjacking tricks users into interacting with hidden UI layers. Auditing framing response headers ensures web pages cannot be loaded inside unauthorized third-party iframes.
+* **Code Snippet:**
+    ```python
+    if not has_xfo_protection and not has_csp_protection:
+        print("Vulnerability Detected: Potential Clickjacking Flaw")
+    ```
