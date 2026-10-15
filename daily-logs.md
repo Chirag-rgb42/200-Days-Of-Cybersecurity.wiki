@@ -1096,3 +1096,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not has_xfo_protection and not has_csp_protection:
         print("Vulnerability Detected: Potential Clickjacking Flaw")
     ```
+
+---
+
+#### Day 89: Automated Open Redirect Vulnerability Scanner
+* **Date:** October 15, 2026
+* **What I Did:** Built a web application security script in Python to test navigation and login parameters against external URLs and protocol-relative strings to detect Open Redirect flaws.
+* **Key Concept:** Open redirect vulnerabilities occur when applications accept unvalidated destination URLs, enabling attackers to weaponize trusted domains for phishing campaigns.
+* **Code Snippet:**
+    ```python
+    is_external = val.startswith("http://") or val.startswith("https://") or val.startswith("//")
+    if is_external and domain not in val:
+        print("Vulnerability Detected: Open Redirect Flaw")
+    ```
