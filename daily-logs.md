@@ -1109,3 +1109,17 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if is_external and domain not in val:
         print("Vulnerability Detected: Open Redirect Flaw")
     ```
+
+---
+
+#### Day 90: Automated Subdomain Enumeration Scanner
+* **Date:** October 16, 2026
+* **What I Did:** Built a penetration testing reconnaissance script in Python to automate subdomain discovery using prefix wordlists and flag exposed administrative or staging hosts.
+* **Key Concept:** Subdomain enumeration maps an organization's external attack surface to uncover forgotten, unpatched, or misconfigured web properties.
+* **Code Snippet:**
+    ```python
+    for prefix in wordlist:
+        hostname = f"{prefix}.{domain}"
+        if hostname in active_subdomains_mock:
+            discovered_hosts.append(hostname)
+    ```
