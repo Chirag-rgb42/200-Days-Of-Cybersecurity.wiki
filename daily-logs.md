@@ -1123,3 +1123,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         if hostname in active_subdomains_mock:
             discovered_hosts.append(hostname)
     ```
+
+---
+
+#### Day 91: Automated SSL/TLS Certificate & Cipher Auditor
+* **Date:** October 17, 2026
+* **What I Did:** Built a web infrastructure security script in Python to audit HTTPS endpoints for deprecated TLS versions, expired certificates, and self-signed trust issues.
+* **Key Concept:** Transport Layer Security (TLS) auditing protects data in transit by enforcing modern cryptographic standards and valid certificate trust chains.
+* **Code Snippet:**
+    ```python
+    if tls in ["TLSv1.0", "TLSv1.1"] or expired or self_signed:
+        print("Vulnerability Detected: TLS / Certificate Security Flaw")
+    ```
