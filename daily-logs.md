@@ -1135,3 +1135,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if tls in ["TLSv1.0", "TLSv1.1"] or expired or self_signed:
         print("Vulnerability Detected: TLS / Certificate Security Flaw")
     ```
+
+---
+
+#### Day 92: Automated Security Headers Auditor
+* **Date:** October 18, 2026
+* **What I Did:** Built a web application security auditing script in Python to check HTTP response headers for missing security baselines (HSTS, CSP, X-Content-Type-Options, X-Frame-Options).
+* **Key Concept:** HTTP security headers provide vital browser-level defense controls to mitigate MIME-sniffing, XSS, and protocol downgrade attacks.
+* **Code Snippet:**
+    ```python
+    missing_headers = [h for h in required_headers if h not in headers]
+    if missing_headers:
+        print("Vulnerability Detected: Missing Security Headers")
+    ```
