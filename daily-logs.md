@@ -1148,3 +1148,17 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if missing_headers:
         print("Vulnerability Detected: Missing Security Headers")
     ```
+
+---
+
+#### Day 93: Automated Web Directory & Endpoint Fuzzer
+* **Date:** October 19, 2026
+* **What I Did:** Built a web penetration testing script in Python to automate content discovery and brute-force hidden directories, backup archives, and administrative endpoints using a wordlist.
+* **Key Concept:** Web directory fuzzing maps unlinked application paths and sensitive files, helping security teams find forgotten endpoints before attackers do.
+* **Code Snippet:**
+    ```python
+    for path in wordlist:
+        full_path = f"/{path}"
+        if full_path in active_endpoints_mock:
+            print(f"Found path: {full_path} with status {status_code}")
+    ```
