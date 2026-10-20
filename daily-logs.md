@@ -1162,3 +1162,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         if full_path in active_endpoints_mock:
             print(f"Found path: {full_path} with status {status_code}")
     ```
+
+---
+
+#### Day 94: Automated HTTP Parameter Pollution (HPP) Vulnerability Scanner
+* **Date:** October 20, 2026
+* **What I Did:** Built a web application security script in Python to test query parameters for duplicate value handling discrepancies and detect HTTP Parameter Pollution (HPP) flaws.
+* **Key Concept:** HPP exploits differences in how servers and frameworks parse multiple parameters sharing the same name, enabling attackers to bypass security filters and manipulate business logic.
+* **Code Snippet:**
+    ```python
+    if len(vals) > 1 and behavior in ["array", "last", "concatenation"]:
+        print("Vulnerability Detected: HTTP Parameter Pollution Flaw")
+    ```
