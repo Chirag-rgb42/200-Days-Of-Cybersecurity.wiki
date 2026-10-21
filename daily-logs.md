@@ -1174,3 +1174,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if len(vals) > 1 and behavior in ["array", "last", "concatenation"]:
         print("Vulnerability Detected: HTTP Parameter Pollution Flaw")
     ```
+
+---
+
+#### Day 95: Automated Server-Side Template Injection (SSTI) Scanner
+* **Date:** October 21, 2026
+* **What I Did:** Built a web application security script in Python to test input parameters against template expression probes and detect Server-Side Template Injection (SSTI) flaws.
+* **Key Concept:** SSTI occurs when applications concatenate user input directly into template engines, allowing attackers to evaluate arbitrary code and achieve remote server compromise.
+* **Code Snippet:**
+    ```python
+    if "{{7*7}}" in probe and expected == "49":
+        print("Vulnerability Detected: Server-Side Template Injection Flaw")
+    ```
