@@ -1186,3 +1186,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if "{{7*7}}" in probe and expected == "49":
         print("Vulnerability Detected: Server-Side Template Injection Flaw")
     ```
+
+---
+
+#### Day 96: Automated Prototype Pollution Vulnerability Scanner
+* **Date:** October 22, 2026
+* **What I Did:** Built an API security assessment script in Python to test JSON request payloads against prototype manipulation keys (`__proto__`, `constructor`) and detect Prototype Pollution flaws.
+* **Key Concept:** Prototype pollution allows attackers to inject properties into JavaScript's global object prototype through recursive object merging, corrupting application logic across all objects.
+* **Code Snippet:**
+    ```python
+    is_polluted = any(key in pollution_keys for key in payload.keys())
+    if is_polluted:
+        print("Vulnerability Detected: Prototype Pollution Flaw")
+    ```
