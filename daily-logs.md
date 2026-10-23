@@ -1199,3 +1199,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if is_polluted:
         print("Vulnerability Detected: Prototype Pollution Flaw")
     ```
+
+---
+
+#### Day 97: Automated Insecure Deserialization Vulnerability Scanner
+* **Date:** October 23, 2026
+* **What I Did:** Built an API security assessment script in Python to audit request parameters and session blobs for unsafe native serialization formats (Python Pickle, Java Object Streams) to detect Insecure Deserialization flaws.
+* **Key Concept:** Insecure deserialization occurs when applications parse untrusted serialized objects without validation, enabling attackers to inject gadget chains for Remote Code Execution.
+* **Code Snippet:**
+    ```python
+    if fmt in ["Python Pickle", "Java ObjectStream", "PHP Unserialize"]:
+        print("Vulnerability Detected: Insecure Deserialization Flaw")
+    ```
