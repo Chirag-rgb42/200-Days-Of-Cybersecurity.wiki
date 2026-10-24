@@ -1211,3 +1211,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if fmt in ["Python Pickle", "Java ObjectStream", "PHP Unserialize"]:
         print("Vulnerability Detected: Insecure Deserialization Flaw")
     ```
+
+---
+
+#### Day 98: Automated Race Condition & TOCTOU Vulnerability Scanner
+* **Date:** October 24, 2026
+* **What I Did:** Built a web concurrency assessment script in Python to simulate multi-threaded request bursts and detect Time-of-Check to Time-of-Use (TOCTOU) race condition flaws.
+* **Key Concept:** Race conditions occur when multi-threaded applications handle transactions without atomic database locking, allowing attackers to exploit timing windows for unauthorized actions like coupon reuse.
+* **Code Snippet:**
+    ```python
+    if not atomic and successes > 1:
+        print("Vulnerability Detected: Race Condition / TOCTOU Flaw")
+    ```
