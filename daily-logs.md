@@ -1223,3 +1223,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not atomic and successes > 1:
         print("Vulnerability Detected: Race Condition / TOCTOU Flaw")
     ```
+
+---
+
+#### Day 99: Automated GraphQL Vulnerability & Introspection Scanner
+* **Date:** October 25, 2026
+* **What I Did:** Built an API security assessment script in Python to audit GraphQL endpoints for exposed introspection schemas, unconstrained batching, and excessive query depths.
+* **Key Concept:** GraphQL introspection reveals complete database schemas if left enabled in production, while missing query depth limits can lead to denial-of-service.
+* **Code Snippet:**
+    ```python
+    if introspection or batching or depth > 5:
+        print("Vulnerability Detected: GraphQL Security Flaw")
+    ```
