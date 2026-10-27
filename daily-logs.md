@@ -1249,3 +1249,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         total_findings = audit_headers() + audit_tls() + audit_recon()
         return total_findings
     ```
+
+---
+
+#### Day 101: Automated Active Directory Kerberoasting & Service Account Auditor
+* **Date:** October 27, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Active Directory service principal names (SPNs), encryption types, and password hygiene to detect Kerberoasting vulnerabilities.
+* **Key Concept:** Kerberoasting allows authenticated domain users to request TGS tickets for service accounts and crack them offline. Auditing SPNs and enforcing gMSAs mitigates this enterprise risk.
+* **Code Snippet:**
+    ```python
+    if weak_pass or enc == "RC4_HMAC":
+        print("Vulnerability Detected: Kerberoasting / Service Account Flaw")
+    ```
