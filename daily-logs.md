@@ -1261,3 +1261,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if weak_pass or enc == "RC4_HMAC":
         print("Vulnerability Detected: Kerberoasting / Service Account Flaw")
     ```
+
+---
+
+#### Day 102: Automated Active Directory AS-REP Roasting Auditor
+* **Date:** October 28, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Active Directory user accounts for disabled Kerberos pre-authentication (`DONT_REQ_PREAUTH`) to detect AS-REP Roasting vulnerabilities.
+* **Key Concept:** AS-REP Roasting allows attackers to request tickets for accounts without pre-authentication and crack their password hashes offline. Enforcing pre-auth eliminates this attack vector.
+* **Code Snippet:**
+    ```python
+    if not pre_auth:
+        print("Vulnerability Detected: AS-REP Roasting Flaw")
+    ```
