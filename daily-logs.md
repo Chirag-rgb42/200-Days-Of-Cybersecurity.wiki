@@ -1273,3 +1273,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not pre_auth:
         print("Vulnerability Detected: AS-REP Roasting Flaw")
     ```
+
+---
+
+#### Day 103: Automated Active Directory Unconstrained Delegation Auditor
+* **Date:** October 29, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Active Directory computer and user objects for unconstrained delegation misconfigurations.
+* **Key Concept:** Unconstrained delegation causes servers to cache client TGTs in memory, allowing attackers who compromise the server to hijack administrator tickets and achieve domain takeover.
+* **Code Snippet:**
+    ```python
+    if unconstrained and not is_dc:
+        print("Vulnerability Detected: Unconstrained Delegation Risk")
+    ```
