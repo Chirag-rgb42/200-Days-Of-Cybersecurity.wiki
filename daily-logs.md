@@ -1285,3 +1285,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if unconstrained and not is_dc:
         print("Vulnerability Detected: Unconstrained Delegation Risk")
     ```
+
+---
+
+#### Day 104: Automated Active Directory Constrained Delegation Auditor
+* **Date:** October 30, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Active Directory constrained delegation configurations (`msDS-AllowedToDelegateTo`) and detect risky S4U abuse paths.
+* **Key Concept:** Constrained delegation restricts service impersonation, but misconfigured targets allowing delegation to Domain Controllers (CIFS/LDAP) enable full domain escalation if compromised.
+* **Code Snippet:**
+    ```python
+    if risky or any("dc01.corp.local" in target.lower() for target in targets):
+        print("Vulnerability Detected: Risky Constrained Delegation Path")
+    ```
