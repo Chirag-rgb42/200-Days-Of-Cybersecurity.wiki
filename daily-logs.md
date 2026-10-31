@@ -1297,3 +1297,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if risky or any("dc01.corp.local" in target.lower() for target in targets):
         print("Vulnerability Detected: Risky Constrained Delegation Path")
     ```
+
+---
+
+#### Day 105: Automated Active Directory Resource-Based Constrained Delegation (RBCD) Auditor
+* **Date:** October 31, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Active Directory computer object access control lists (ACLs) and detect Resource-Based Constrained Delegation (RBCD) privilege escalation paths.
+* **Key Concept:** RBCD allows target resources to control delegation. If users hold write permissions over a computer object, they can configure RBCD to impersonate domain admins and take over the asset.
+* **Code Snippet:**
+    ```python
+    if write_perms or rbcd:
+        print("Vulnerability Detected: Resource-Based Constrained Delegation Risk")
+    ```
