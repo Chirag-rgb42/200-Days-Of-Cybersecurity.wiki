@@ -1309,3 +1309,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if write_perms or rbcd:
         print("Vulnerability Detected: Resource-Based Constrained Delegation Risk")
     ```
+
+---
+
+#### Day 106: Automated Active Directory DCSync Vulnerability Auditor
+* **Date:** November 01, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Active Directory domain DACLs for unauthorized directory replication permissions (`DS-Replication-Get-Changes` and `DS-Replication-Get-Changes-All`) to detect DCSync vulnerabilities.
+* **Key Concept:** DCSync leverages directory replication protocols (MS-DRSR) to extract NTLM password hashes across the domain without executing code on Domain Controllers. Restricting replication rights strictly to DCs is critical.
+* **Code Snippet:**
+    ```python
+    if (get_changes or get_changes_all) and not is_dc:
+        print("Vulnerability Detected: Unauthorized DCSync Privileges Flagged")
+    ```
