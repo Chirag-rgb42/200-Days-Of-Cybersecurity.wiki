@@ -1321,3 +1321,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if (get_changes or get_changes_all) and not is_dc:
         print("Vulnerability Detected: Unauthorized DCSync Privileges Flagged")
     ```
+
+---
+
+#### Day 107: Automated Active Directory AdminSDHolder & SDProp Auditor
+* **Date:** November 02, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit the `AdminSDHolder` container ACL and detect orphaned `adminCount=1` accounts across Active Directory.
+* **Key Concept:** SDProp overwrites ACLs on protected accounts using `AdminSDHolder` as a template every 60 minutes. Backdoors on `AdminSDHolder` propagate domain-wide, while orphaned `adminCount=1` accounts retain broken ACL inheritance.
+* **Code Snippet:**
+    ```python
+    if acount == 1 and not is_admin:
+        print("Vulnerability Detected: Orphaned adminCount Account Flagged")
+    ```
