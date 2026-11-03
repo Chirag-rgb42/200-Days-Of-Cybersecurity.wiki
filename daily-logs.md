@@ -1333,3 +1333,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if acount == 1 and not is_admin:
         print("Vulnerability Detected: Orphaned adminCount Account Flagged")
     ```
+
+---
+
+#### Day 108: Automated Active Directory LAPS Misconfiguration Auditor
+* **Date:** November 03, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit computer object DACLs for unauthorized read permissions on LAPS password attributes (`ms-MACS-AdministratorPassword`).
+* **Key Concept:** LAPS rotates local admin passwords automatically and stores them in AD. Misconfigured DACLs allowing non-admin users or service accounts to read these attributes expose plaintext local admin credentials across the domain.
+* **Code Snippet:**
+    ```python
+    if can_read and not authorized:
+        print("Vulnerability Detected: Unauthorized LAPS Read Permission")
+    ```
