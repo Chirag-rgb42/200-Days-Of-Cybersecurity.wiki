@@ -1345,3 +1345,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if can_read and not authorized:
         print("Vulnerability Detected: Unauthorized LAPS Read Permission")
     ```
+
+---
+
+#### Day 109: Automated Active Directory GPO Security & DACL Auditor
+* **Date:** November 04, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Group Policy Object (GPO) Access Control Lists (ACLs) for unauthorized write, edit, and DACL modification permissions.
+* **Key Concept:** GPOs enforce domain-wide configurations. Misconfigured ACLs allowing delegated users or service accounts to modify GPOs give attackers automated code execution across all linked endpoints.
+* **Code Snippet:**
+    ```python
+    if perm in ["Edit Settings", "WriteDacl", "Full Control"] and not authorized:
+        print("Vulnerability Detected: Unauthorized GPO Edit Permission")
+    ```
