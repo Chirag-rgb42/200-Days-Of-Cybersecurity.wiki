@@ -1357,3 +1357,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if perm in ["Edit Settings", "WriteDacl", "Full Control"] and not authorized:
         print("Vulnerability Detected: Unauthorized GPO Edit Permission")
     ```
+
+---
+
+#### Day 110: Automated Active Directory CS ESC1 Vulnerability Auditor
+* **Date:** November 05, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Active Directory Certificate Services (AD CS) templates for ESC1 misconfigurations enabling domain escalation.
+* **Key Concept:** ESC1 occurs when authentication-enabled certificate templates permit low-privileged users to supply arbitrary Subject Alternative Names (SANs), allowing Domain Admin impersonation via PKINIT.
+* **Code Snippet:**
+    ```python
+    if client_auth and supplies_san and ("Domain Users" in perms):
+        print("Vulnerability Detected: AD CS ESC1 Misconfiguration Flagged")
+    ```
