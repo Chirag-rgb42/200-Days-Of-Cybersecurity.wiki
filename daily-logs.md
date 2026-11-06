@@ -1369,3 +1369,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if client_auth and supplies_san and ("Domain Users" in perms):
         print("Vulnerability Detected: AD CS ESC1 Misconfiguration Flagged")
     ```
+
+---
+
+#### Day 111: Automated Active Directory Protected Users Group Auditor
+* **Date:** November 06, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit administrative user accounts for enrollment in the Active Directory `Protected Users` group and verify LSASS mitigation controls.
+* **Key Concept:** Adding Tier 0 accounts to the Protected Users group disables NTLM authentication, prevents credential caching, and restricts delegation, protecting admin credentials from LSASS memory dumping.
+* **Code Snippet:**
+    ```python
+    if ("Admin" in role) and not is_protected:
+        print("Vulnerability Detected: Tier 0 Account Missing Protected Users Controls")
+    ```
