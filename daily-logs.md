@@ -1381,3 +1381,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if ("Admin" in role) and not is_protected:
         print("Vulnerability Detected: Tier 0 Account Missing Protected Users Controls")
     ```
+
+---
+
+#### Day 112: Automated Active Directory LSA Protection & Credential Guard Auditor
+* **Date:** November 07, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit domain endpoints for LSA Protection (`RunAsPPL`) and Windows Defender Credential Guard status.
+* **Key Concept:** LSA Protection blocks process handle access to `lsass.exe`, while Credential Guard isolates NTLM/Kerberos secrets inside a Virtualization-Based Security (VBS) enclave to prevent credential theft.
+* **Code Snippet:**
+    ```python
+    if not lsa_ppl or not cred_guard:
+        print("Vulnerability Detected: Inadequate Credential Isolation")
+    ```
