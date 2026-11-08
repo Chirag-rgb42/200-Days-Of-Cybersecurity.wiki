@@ -1393,3 +1393,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not lsa_ppl or not cred_guard:
         print("Vulnerability Detected: Inadequate Credential Isolation")
     ```
+
+---
+
+#### Day 113: Automated Active Directory AD CS ESC1 Vulnerability Auditor
+* **Date:** November 08, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Active Directory Certificate Services (AD CS) template configurations for ESC1 misconfigurations.
+* **Key Concept:** ESC1 allows low-privileged users to request certificates specifying an arbitrary Subject Alternative Name (SAN) and Client Authentication EKU, enabling complete domain takeover via user impersonation.
+* **Code Snippet:**
+    ```python
+    if san and client_auth and low_priv:
+        print("Vulnerability Detected: AD CS ESC1 Misconfiguration")
+    ```
