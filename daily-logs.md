@@ -1405,3 +1405,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if san and client_auth and low_priv:
         print("Vulnerability Detected: AD CS ESC1 Misconfiguration")
     ```
+
+---
+
+#### Day 114: Automated Active Directory AD CS ESC8 Vulnerability Auditor
+* **Date:** November 09, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Active Directory Certificate Services (AD CS) Web Enrollment endpoints for unencrypted HTTP configurations and missing Extended Protection for Authentication (EPA) to detect ESC8 risks.
+* **Key Concept:** ESC8 enables NTLM relay attacks against AD CS web enrollment interfaces (`/certsrv/`). Attackers can coerce Domain Controller authentication and relay it to request functional domain admin certificates.
+* **Code Snippet:**
+    ```python
+    if http or not epa:
+        print("Vulnerability Detected: AD CS ESC8 NTLM Relay Risk")
+    ```
