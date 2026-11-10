@@ -1417,3 +1417,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if http or not epa:
         print("Vulnerability Detected: AD CS ESC8 NTLM Relay Risk")
     ```
+
+---
+
+#### Day 115: Automated Active Directory GPO Permissions & Abuse Auditor
+* **Date:** November 10, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Active Directory Group Policy Object (GPO) ACLs and identify dangerous delegate write permissions (`GenericWrite`, `WriteDacl`, `WriteProperty`).
+* **Key Concept:** Compromising a GPO with write permissions allows attackers to distribute malicious scripts, scheduled tasks, or local admin creation across all computers in the linked Organizational Unit (OU).
+* **Code Snippet:**
+    ```python
+    if not auth and ("Write" in perm or "Full" in perm):
+        print("Vulnerability Detected: Insecure GPO Delegation Flagged")
+    ```
