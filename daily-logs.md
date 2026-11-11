@@ -1429,3 +1429,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not auth and ("Write" in perm or "Full" in perm):
         print("Vulnerability Detected: Insecure GPO Delegation Flagged")
     ```
+
+---
+
+#### Day 116: Automated Active Directory Domain Trust Auditor
+* **Date:** November 11, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Active Directory domain and forest trust relationships for missing SID filtering protections and insecure trust configurations.
+* **Key Concept:** Domain trusts link separate environments. If SID filtering is disabled on a trust, attackers can leverage SID history injection to move laterally and escalate privileges across domain boundaries.
+* **Code Snippet:**
+    ```python
+    if not sid_filter and tdirection == "Bidirectional":
+        print("Vulnerability Detected: Dangerous Domain Trust Configuration")
+    ```
