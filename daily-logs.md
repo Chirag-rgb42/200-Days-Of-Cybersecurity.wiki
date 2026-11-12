@@ -1441,3 +1441,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not sid_filter and tdirection == "Bidirectional":
         print("Vulnerability Detected: Dangerous Domain Trust Configuration")
     ```
+
+---
+
+#### Day 117: Automated Active Directory LAPS Compliance Auditor
+* **Date:** November 12, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit domain-joined endpoints for Windows LAPS deployment, password rotation compliance, and `msLAPS-Password` attribute read permissions.
+* **Key Concept:** LAPS eliminates shared local administrator passwords across endpoints to prevent Pass-the-Hash lateral movement, provided passwords rotate regularly and AD read ACLs are strictly locked down.
+* **Code Snippet:**
+    ```python
+    if not enabled or is_expired or has_bad_acl:
+        print("Vulnerability Detected: LAPS Compliance Failure")
+    ```
