@@ -1453,3 +1453,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not enabled or is_expired or has_bad_acl:
         print("Vulnerability Detected: LAPS Compliance Failure")
     ```
+
+---
+
+#### Day 118: Automated Active Directory SMB Signing & NTLM Relay Posture Auditor
+* **Date:** November 13, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit domain servers and workstations for mandatory SMB signing enforcement and legacy SMBv1 exposure.
+* **Key Concept:** When SMB signing is only optional rather than required, attackers can relay intercepted NTLM authentication sessions to compromise member servers and workstations. Disabling SMBv1 also eliminates legacy protocol risks.
+* **Code Snippet:**
+    ```python
+    if not signing or smbv1:
+        print("Vulnerability Detected: Insecure SMB Configuration")
+    ```
