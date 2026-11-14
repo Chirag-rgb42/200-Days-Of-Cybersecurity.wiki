@@ -1465,3 +1465,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not signing or smbv1:
         print("Vulnerability Detected: Insecure SMB Configuration")
     ```
+
+---
+
+#### Day 119: Automated Active Directory Password Policy & FGPP Auditor
+* **Date:** November 14, 2026
+* **What I Did:** Built an enterprise Windows security script in Python to audit Default Domain Password Policies and Fine-Grained Password Policies (FGPP/PSOs) for weak length requirements and disabled account lockouts.
+* **Key Concept:** Fine-Grained Password Policies allow customized security requirements across different user groups. Ensuring high-privilege accounts have long passwords and robust lockout thresholds prevents password spraying and brute-force attacks.
+* **Code Snippet:**
+    ```python
+    if is_weak_length or is_lockout_disabled:
+        print("Vulnerability Detected: Insecure Password Policy Configuration")
+    ```
