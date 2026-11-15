@@ -1477,3 +1477,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if is_weak_length or is_lockout_disabled:
         print("Vulnerability Detected: Insecure Password Policy Configuration")
     ```
+
+---
+
+#### Day 120: Unified Active Directory Security Posture & Risk Scoring Suite (Milestone)
+* **Date:** November 15, 2026
+* **What I Did:** Completed the 20-day Enterprise Windows & Active Directory Security phase by building a consolidated Python auditing suite that evaluates Kerberos, ACLs, AD CS, LAPS, SMB Signing, and Credential Isolation into a weighted posture score.
+* **Key Concept:** Enterprise AD security requires holistic visibility; combining findings across identity, PKI, and network layers enables risk-weighted prioritization of Tier-0 remediation.
+* **Code Snippet:**
+    ```python
+    compliance_pct = (score / max_score) * 100
+    print(f"Overall Security Posture Score: {score} / {max_score} ({compliance_pct:.1f}%)")
+    ```
