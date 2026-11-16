@@ -1489,3 +1489,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     compliance_pct = (score / max_score) * 100
     print(f"Overall Security Posture Score: {score} / {max_score} ({compliance_pct:.1f}%)")
     ```
+
+---
+
+#### Day 121: Automated CI/CD Pipeline & GitHub Actions Security Auditor
+* **Date:** November 16, 2026
+* **What I Did:** Kicked off the Application Security & DevSecOps phase by building a Python auditor for CI/CD workflows to detect unpinned third-party actions, overly permissive `GITHUB_TOKEN` scopes, and risky `pull_request_target` triggers.
+* **Key Concept:** Software supply chain security requires pinning external CI/CD dependencies to immutable commit SHAs and enforcing least-privilege token scopes to prevent build pipeline hijacking.
+* **Code Snippet:**
+    ```python
+    def is_pinned_to_sha(action_ref):
+        ref = action_ref.split("@", 1)[1]
+        return len(ref) == 40 and all(c in "0123456789abcdefABCDEF" for c in ref)
+    ```
