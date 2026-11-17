@@ -1502,3 +1502,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         ref = action_ref.split("@", 1)[1]
         return len(ref) == 40 and all(c in "0123456789abcdefABCDEF" for c in ref)
     ```
+
+---
+
+#### Day 122: Automated Dockerfile & Container Build Security Auditor
+* **Date:** November 17, 2026
+* **What I Did:** Built a static security analyzer in Python to audit `Dockerfile` configurations for default root execution, mutable `:latest` base image tags, exposed SSH ports, and hardcoded secrets in `ENV`/`ARG` instructions.
+* **Key Concept:** Shifting container security left prevents vulnerable images from entering registries; dropping root privileges via `USER` and keeping secrets out of image layers are essential DevSecOps baselines.
+* **Code Snippet:**
+    ```python
+    if line.upper().startswith(("ENV ", "ARG ")) and SECRET_PATTERNS.search(line):
+        findings.append("Potential secret detected in build instruction.")
+    ```
