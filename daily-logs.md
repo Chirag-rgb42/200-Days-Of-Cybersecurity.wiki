@@ -1514,3 +1514,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if line.upper().startswith(("ENV ", "ARG ")) and SECRET_PATTERNS.search(line):
         findings.append("Potential secret detected in build instruction.")
     ```
+
+---
+
+#### Day 123: Automated Dependency Confusion & SBOM Package Auditor
+* **Date:** November 18, 2026
+* **What I Did:** Built an Application Security & DevSecOps tool in Python to audit application dependency manifests and SBOM entries for dependency confusion exposure, unpinned version specifiers, missing integrity hashes, and known vulnerable package versions.
+* **Key Concept:** Dependency confusion occurs when package resolvers fall back to public registries for internal package names; locking private registries and enforcing exact version + hash pinning secures the software supply chain.
+* **Code Snippet:**
+    ```python
+    if pkg in INTERNAL_PRIVATE_PACKAGES and source != "private-artifactory-only":
+        findings.append(f"Dependency Confusion Risk: Internal package '{pkg}' allows public fallback.")
+    ```
