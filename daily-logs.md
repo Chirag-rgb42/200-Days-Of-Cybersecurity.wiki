@@ -1526,3 +1526,19 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if pkg in INTERNAL_PRIVATE_PACKAGES and source != "private-artifactory-only":
         findings.append(f"Dependency Confusion Risk: Internal package '{pkg}' allows public fallback.")
     ```
+
+---
+
+#### Day 124: Automated Pre-Commit Secret & High-Entropy Token Scanner
+* **Date:** November 19, 2026
+* **What I Did:** Built a DevSecOps pre-commit scanner in Python combining regex signature matching with Shannon entropy scoring to detect and block hardcoded API keys and tokens before they enter Git history.
+* **Key Concept:** Regex patterns catch known vendor key formats (AWS, GitHub, Stripe), while Shannon entropy identifies high-randomness custom secrets that lack standard prefixes.
+* **Code Snippet:**
+    ```python
+    def calculate_shannon_entropy(data):
+        entropy = 0.0
+        for char in set(data):
+            prob = data.count(char) / len(data)
+            entropy -= prob * math.log2(prob)
+        return entropy
+    ```
