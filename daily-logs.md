@@ -1542,3 +1542,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
             entropy -= prob * math.log2(prob)
         return entropy
     ```
+
+---
+
+#### Day 125: Automated Infrastructure-as-Code (IaC) Terraform Security Auditor
+* **Date:** November 20, 2026
+* **What I Did:** Built a static Infrastructure-as-Code (IaC) security auditor in Python to inspect Terraform resource blocks for public S3 bucket ACLs, unencrypted storage/databases, and unrestricted `0.0.0.0/0` administrative ingress rules.
+* **Key Concept:** Auditing declarative IaC templates before `terraform apply` prevents cloud misconfigurations from ever being provisioned in production environments.
+* **Code Snippet:**
+    ```python
+    if cidr == "0.0.0.0/0" and port in ADMIN_PORTS:
+        findings.append(f"Unrestricted Ingress ('0.0.0.0/0' on port {port}): Administrative ports must not be exposed globally.")
+    ```
