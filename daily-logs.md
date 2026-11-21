@@ -1553,4 +1553,14 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     ```python
     if cidr == "0.0.0.0/0" and port in ADMIN_PORTS:
         findings.append(f"Unrestricted Ingress ('0.0.0.0/0' on port {port}): Administrative ports must not be exposed globally.")
+    ```---
+
+#### Day 126: Automated AST-Based SAST Code Vulnerability Scanner
+* **Date:** November 21, 2026
+* **What I Did:** Built an Abstract Syntax Tree (AST) Static Application Security Testing (SAST) scanner in Python to detect OS command injection sinks (`os.system`, `shell=True`), unsafe deserialization (`pickle.loads`), and broken cryptographic hash functions (`MD5`/`SHA1`).
+* **Key Concept:** Parsing source code via AST enables context-aware vulnerability detection (such as inspecting keyword arguments like `shell=True`) without executing untrusted application code.
+* **Code Snippet:**
+    ```python
+    if kw.arg == "shell" and isinstance(kw.value, ast.Constant) and kw.value.value is True:
+        self.findings.append((node.lineno, "High - Shell Injection Risk with shell=True"))
     ```
