@@ -1564,3 +1564,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if kw.arg == "shell" and isinstance(kw.value, ast.Constant) and kw.value.value is True:
         self.findings.append((node.lineno, "High - Shell Injection Risk with shell=True"))
     ```
+
+---
+
+#### Day 127: Automated JWT (JSON Web Token) Security & Configuration Auditor
+* **Date:** November 22, 2026
+* **What I Did:** Built an Application Security tool in Python to decode and audit JSON Web Tokens (JWTs) and API validation settings for `"alg": "none"` vulnerabilities, weak HMAC secret sizes, excessive token lifetimes, and missing `exp`/`iss`/`aud` claims.
+* **Key Concept:** Stateless JWT authentication fails catastrophically when servers trust untrusted `alg` headers, use weak symmetric keys, or omit strict temporal and audience claim validation.
+* **Code Snippet:**
+    ```python
+    if str(alg).lower() == "none" or not signature:
+        findings.append("Critical - Unsigned Token ('alg: none'): Attackers can forge arbitrary claims.")
+    ```
