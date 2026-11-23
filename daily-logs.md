@@ -1576,3 +1576,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if str(alg).lower() == "none" or not signature:
         findings.append("Critical - Unsigned Token ('alg: none'): Attackers can forge arbitrary claims.")
     ```
+
+---
+
+#### Day 128: Automated HTTP Security Headers & CSP Policy Auditor
+* **Date:** November 23, 2026
+* **What I Did:** Built an Application Security auditor in Python to inspect web application HTTP response headers for missing HSTS, weak `Content-Security-Policy` directives (`'unsafe-inline'`, `'unsafe-eval'`, wildcards), missing `nosniff`/clickjacking headers, and server version banners.
+* **Key Concept:** Strict HTTP response headers instruct browsers to block Cross-Site Scripting (XSS), clickjacking, and protocol downgrade attacks at the client layer.
+* **Code Snippet:**
+    ```python
+    if "'unsafe-inline'" in csp or "'unsafe-eval'" in csp:
+        findings.append("Weak CSP Directive: Allows inline script execution, weakening XSS protection.")
+    ```
