@@ -1588,3 +1588,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if "'unsafe-inline'" in csp or "'unsafe-eval'" in csp:
         findings.append("Weak CSP Directive: Allows inline script execution, weakening XSS protection.")
     ```
+
+---
+
+#### Day 129: Automated CORS & Session Cookie Security Auditor
+* **Date:** November 24, 2026
+* **What I Did:** Built an Application Security auditor in Python to inspect web API CORS policies and `Set-Cookie` directives for arbitrary origin reflection, `null` origin trust, and missing `HttpOnly`, `Secure`, and `SameSite` flags.
+* **Key Concept:** Reflecting untrusted `Origin` headers with `Access-Control-Allow-Credentials: true` lets malicious sites read authenticated API data, while missing cookie flags expose sessions to XSS and CSRF attacks.
+* **Code Snippet:**
+    ```python
+    if allow_origin == probe_origin and allow_origin not in TRUSTED_ORIGINS:
+        findings.append("Arbitrary CORS Origin Reflection: Untrusted domains can read authenticated responses.")
+    ```
