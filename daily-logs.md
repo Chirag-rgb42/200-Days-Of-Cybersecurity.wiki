@@ -1600,3 +1600,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if allow_origin == probe_origin and allow_origin not in TRUSTED_ORIGINS:
         findings.append("Arbitrary CORS Origin Reflection: Untrusted domains can read authenticated responses.")
     ```
+
+---
+
+#### Day 130: Automated SSRF & URL Allowlist Security Validator
+* **Date:** November 25, 2026
+* **What I Did:** Built an Application Security defensive validator in Python using `urllib.parse` and `ipaddress` to block Server-Side Request Forgery (SSRF) vectors including private RFC 1918 subnets, loopback addresses, link-local cloud metadata endpoints (`169.254.169.254`), and unsafe URL schemes.
+* **Key Concept:** Preventing SSRF requires strict `http`/`https` scheme filtering, blocking non-public IP ranges (`is_private`, `is_loopback`, `is_link_local`), and enforcing domain allowlists before making outbound requests.
+* **Code Snippet:**
+    ```python
+    if ip_obj.is_link_local:
+        return False, f"Blocked Link-Local / Cloud Metadata IP ('{ip_obj}'): Access prohibited."
+    ```
