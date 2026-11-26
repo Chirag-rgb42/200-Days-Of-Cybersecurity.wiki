@@ -1612,3 +1612,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if ip_obj.is_link_local:
         return False, f"Blocked Link-Local / Cloud Metadata IP ('{ip_obj}'): Access prohibited."
     ```
+
+---
+
+#### Day 131: Automated XXE (XML External Entity) & Unsafe Parser Security Auditor
+* **Date:** November 26, 2026
+* **What I Did:** Built an Application Security auditor in Python to inspect XML payloads for external `SYSTEM`/`PUBLIC` entity declarations and Billion Laughs expansion while verifying parser hardening (`defusedxml` vs. unhardened standard `xml.*` modules).
+* **Key Concept:** XML External Entity (XXE) vulnerabilities occur when parsers resolve external DTDs; disabling DTD processing and using `defusedxml` prevents local file disclosure and entity expansion DoS.
+* **Code Snippet:**
+    ```python
+    if EXTERNAL_ENTITY_PATTERN.search(payload):
+        findings.append("Critical - XXE External Entity Detected ('<!ENTITY ... SYSTEM/PUBLIC>').")
+    ```
