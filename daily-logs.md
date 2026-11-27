@@ -1624,3 +1624,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if EXTERNAL_ENTITY_PATTERN.search(payload):
         findings.append("Critical - XXE External Entity Detected ('<!ENTITY ... SYSTEM/PUBLIC>').")
     ```
+
+---
+
+#### Day 132: Automated Path Traversal & Safe File-Access Validator
+* **Date:** November 27, 2026
+* **What I Did:** Built an Application Security defensive file validator in Python using `pathlib.Path.resolve()` and `is_relative_to()` to block directory traversal (`../`), URL-encoded bypasses, null-byte injections, and unauthorized file extensions.
+* **Key Concept:** String replacement (`replace('../', '')`) is easily bypassed; canonicalizing paths with `Path.resolve()` and verifying sandbox containment via `is_relative_to()` reliably stops arbitrary file read vulnerabilities.
+* **Code Snippet:**
+    ```python
+    candidate_path = (base_dir / decoded_name).resolve()
+    if not candidate_path.is_relative_to(base_dir):
+        return False, "Blocked Directory Traversal: Path escapes sandbox."
+    ```
