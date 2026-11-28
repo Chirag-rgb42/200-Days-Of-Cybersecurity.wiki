@@ -1637,3 +1637,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not candidate_path.is_relative_to(base_dir):
         return False, "Blocked Directory Traversal: Path escapes sandbox."
     ```
+
+---
+
+#### Day 133: Automated SQL Injection (SQLi) Query & Parameterization Auditor
+* **Date:** November 28, 2026
+* **What I Did:** Built a static Application Security auditor in Python to scan database repository modules for unparameterized SQL queries built with f-strings, `+` concatenation, or `.format()`, verifying compliance with prepared statements.
+* **Key Concept:** Parameterized queries separate SQL syntax from user-supplied data at the driver level, completely neutralizing SQL Injection regardless of input characters.
+* **Code Snippet:**
+    ```python
+    if UNSAFE_FSTRING_SQL.search(stripped):
+        findings.append("Critical - SQLi via f-string: Replace with parameterized placeholders.")
+    ```
