@@ -1649,3 +1649,14 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if UNSAFE_FSTRING_SQL.search(stripped):
         findings.append("Critical - SQLi via f-string: Replace with parameterized placeholders.")
     ```
+
+---
+
+#### Day 134: Automated Cross-Site Scripting (XSS) & Output Encoding Auditor
+* **Date:** November 29, 2026
+* **What I Did:** Built an Application Security auditor in Python to scan web templates and UI scripts for auto-escape bypasses (`| safe`, `Markup()`, `innerHTML`, `dangerouslySetInnerHTML`) and verify contextual HTML entity encoding.
+* **Key Concept:** Modern frameworks escape output by default; XSS vulnerabilities typically occur when developers explicitly disable auto-escaping or inject unescaped user strings into DOM sinks.
+* **Code Snippet:**
+    ```python
+    escaped_output = html.escape(untrusted_input, quote=True)
+    ```
