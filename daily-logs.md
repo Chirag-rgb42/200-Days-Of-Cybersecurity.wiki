@@ -1660,3 +1660,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     ```python
     escaped_output = html.escape(untrusted_input, quote=True)
     ```
+
+
+---
+
+#### Day 135: Automated BOLA (Broken Object-Level Authorization) & Access Control Auditor
+* **Date:** November 30, 2026
+* **What I Did:** Built an Application Security auditor in Python to evaluate API routes and cross-user authorization policies for Broken Object-Level Authorization (BOLA / IDOR), missing authentication middleware, and enumerable sequential object IDs.
+* **Key Concept:** Authentication only verifies identity; every API endpoint accepting an object ID must explicitly verify `resource.owner_id == current_user.id` before returning or modifying data.
+* **Code Snippet:**
+    ```python
+    if not owner_check or (requester != owner and status == 200):
+        findings.append("Critical - BOLA / IDOR Vulnerability: Cross-user resource access permitted.")
+    ```
