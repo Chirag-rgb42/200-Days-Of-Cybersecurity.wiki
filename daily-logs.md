@@ -1673,3 +1673,17 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not owner_check or (requester != owner and status == 200):
         findings.append("Critical - BOLA / IDOR Vulnerability: Cross-user resource access permitted.")
     ```
+
+---
+
+#### Day 136: Automated Mass Assignment & API Schema Allowlist Validator
+* **Date:** December 1, 2026
+* **What I Did:** Built an Application Security schema validator in Python using explicit Data Transfer Object (DTO) allowlists to detect and block Mass Assignment / Broken Object Property Level Authorization attacks (`role`, `is_admin`, `account_balance` injection).
+* **Key Concept:** Blindly binding incoming JSON request payloads into ORM models lets attackers overwrite privileged internal attributes; enforcing strict per-endpoint field allowlists neutralizes Mass Assignment.
+* **Code Snippet:**
+    ```python
+    if key in USER_PROFILE_ALLOWED_FIELDS:
+        sanitized_dto[key] = value
+    elif key in RESTRICTED_SYSTEM_FIELDS:
+        privileged_injections.append(key)
+    ```
