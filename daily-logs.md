@@ -1687,3 +1687,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     elif key in RESTRICTED_SYSTEM_FIELDS:
         privileged_injections.append(key)
     ```
+
+---
+
+#### Day 137: Automated API Rate Limiting & Brute-Force Protection Auditor
+* **Date:** December 2, 2026
+* **What I Did:** Built an Application Security auditor and sliding-window rate limiter in Python to detect missing or overly permissive throttling quotas on authentication/OTP endpoints and block credential-stuffing bursts with `HTTP 429 Too Many Requests`.
+* **Key Concept:** Unrestricted Resource Consumption (OWASP API Top 10) enables automated credential stuffing and OTP brute-forcing; sliding-window rate limiting caps burst rates per client IP across rolling time windows.
+* **Code Snippet:**
+    ```python
+    if len(history) >= self.max_requests:
+        return False, f"HTTP 429 Too Many Requests (Retry-After: {retry_after}s)"
+    ```
