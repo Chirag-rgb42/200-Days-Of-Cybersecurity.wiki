@@ -1699,3 +1699,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if len(history) >= self.max_requests:
         return False, f"HTTP 429 Too Many Requests (Retry-After: {retry_after}s)"
     ```
+
+---
+
+#### Day 138: Automated GraphQL Security & Query Depth/Introspection Auditor
+* **Date:** December 4, 2026
+* **What I Did:** Built an Application Security auditor in Python to inspect GraphQL server configurations and incoming queries for production introspection exposure (`__schema`/`__type`), deeply nested circular DoS queries, and aliased mutation batching attacks.
+* **Key Concept:** GraphQL APIs require disabling introspection in production and enforcing strict query depth and alias limits to prevent schema leakage, recursive DoS, and rate-limit bypasses.
+* **Code Snippet:**
+    ```python
+    if depth > MAX_ALLOWED_QUERY_DEPTH:
+        violations.append(f"Blocked Excessive Query Depth ({depth} > max {MAX_ALLOWED_QUERY_DEPTH}).")
+    ```
