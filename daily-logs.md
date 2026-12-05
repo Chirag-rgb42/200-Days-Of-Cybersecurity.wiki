@@ -1711,3 +1711,14 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if depth > MAX_ALLOWED_QUERY_DEPTH:
         violations.append(f"Blocked Excessive Query Depth ({depth} > max {MAX_ALLOWED_QUERY_DEPTH}).")
     ```
+
+---
+
+#### Day 139: Automated Insecure Deserialization & Safe Data-Format Auditor
+* **Date:** December 5, 2026
+* **What I Did:** Built an Application Security auditor in Python to scan microservice code for unsafe `pickle.loads()`, `marshal.loads()`, and `yaml.load()` usage while inspecting incoming base64 payloads for Python Pickle protocol magic headers (`\x80\x02`–`\x80\x05`).
+* **Key Concept:** Deserializing untrusted binary or YAML object streams enables arbitrary code execution; enforcing data-only formats like `json.loads()` and `yaml.safe_load()` eliminates object-instantiation gadget chains.
+* **Code Snippet:**
+    ```python
+    is_pickle_stream = len(raw) >= 2 and raw[0] == 0x80 and raw[1] in (2, 3, 4, 5)
+    ```
