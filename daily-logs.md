@@ -1734,3 +1734,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if blockers or readiness_score < 80:
         print("  ⛔ RELEASE GATE DECISION  : BLOCKED (Production deployment denied)")
     ```
+
+---
+
+#### Day 141: Automated X.509 TLS Certificate Lifecycle & Expiration Auditor
+* **Date:** December 7, 2026
+* **What I Did:** Kicked off the Cryptography, PKI & Zero-Trust phase by building an X.509 TLS Certificate Lifecycle Auditor in Python that checks certificate expiration buffers, asymmetric key lengths (RSA >= 2048 / ECDSA >= 256), SHA-256 signature algorithms, and Subject Alternative Name (SAN) coverage.
+* **Key Concept:** Proactive PKI monitoring prevents unexpected TLS expiration outages while enforcing cryptographic agility against deprecated SHA-1 and 1024-bit RSA keys.
+* **Code Snippet:**
+    ```python
+    if days_remaining <= 7:
+        findings.append(f"Critical - Imminent Expiration ({days_remaining} day(s) remaining): Trigger emergency renewal.")
+    ```
