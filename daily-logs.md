@@ -1759,3 +1759,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if bad_protos:
         findings.append(f"Critical - Deprecated Protocols Enabled ({bad_protos}).")
     ```
+
+---
+
+#### Day 143: Automated Password Hashing & Key Derivation Function (KDF) Auditor
+* **Date:** December 11, 2026
+* **What I Did:** Built a cryptographic security auditor in Python to evaluate stored credential hash formats and Key Derivation Function (KDF) parameters against OWASP standards, catching raw unsalted SHA-256/MD5 hashes, low bcrypt cost factors, and insufficient PBKDF2 iteration counts.
+* **Key Concept:** Fast general-purpose hashes (MD5, SHA-1, SHA-256) are unsafe for password storage; credentials require unique salts and memory-hard, deliberately slow KDFs like Argon2id or high-cost bcrypt.
+* **Code Snippet:**
+    ```python
+    if cost < MIN_BCRYPT_COST:
+        findings.append(f"High - Weak bcrypt Work Factor (cost={cost} < {MIN_BCRYPT_COST}).")
+    ```
