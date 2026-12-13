@@ -1783,3 +1783,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if n in seen:
         duplicates.add(n)
     ```
+
+---
+
+#### Day 145: Automated Mutual TLS (mTLS) & Zero-Trust Service-Mesh Identity Auditor
+* **Date:** December 13, 2026
+* **What I Did:** Built a Zero-Trust security auditor in Python to evaluate microservice Mutual TLS (`STRICT` vs. `PERMISSIVE`) configurations, client X.509 certificate verification, and SPIFFE workload identity allowlists to prevent unauthorized lateral movement.
+* **Key Concept:** Zero-Trust replaces implicit IP/network trust with Mutual TLS (mTLS) and cryptographic SPIFFE workload identities (`spiffe://domain/ns/namespace/sa/service`), verifying both sides of every internal connection.
+* **Code Snippet:**
+    ```python
+    if caller not in allowlist:
+        findings.append(f"High - Unauthorized Lateral Caller ('{caller}'): Block lateral movement!")
+    ```
