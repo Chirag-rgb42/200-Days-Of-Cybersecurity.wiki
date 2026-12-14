@@ -1795,3 +1795,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if caller not in allowlist:
         findings.append(f"High - Unauthorized Lateral Caller ('{caller}'): Block lateral movement!")
     ```
+
+---
+
+#### Day 146: Automated OAuth 2.0 & OIDC PKCE / Redirect-URI Security Auditor
+* **Date:** December 14, 2026
+* **What I Did:** Built an Identity & Access Management (IAM) security auditor in Python to inspect OAuth 2.0 / OIDC client configurations for mandatory PKCE (`S256`), exact HTTPS `redirect_uri` matching, wildcard redirect detection, and deprecated `implicit`/`password` grant types.
+* **Key Concept:** Securing modern SSO requires replacing legacy Implicit flows with Authorization Code + PKCE (`S256`) and enforcing exact HTTPS callback matching to prevent authorization code interception.
+* **Code Snippet:**
+    ```python
+    digest = hashlib.sha256(code_verifier.encode("ascii")).digest()
+    computed_challenge = base64.urlsafe_b64encode(digest).rstrip(b"=").decode("ascii")
+    ```
