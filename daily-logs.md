@@ -1807,3 +1807,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     digest = hashlib.sha256(code_verifier.encode("ascii")).digest()
     computed_challenge = base64.urlsafe_b64encode(digest).rstrip(b"=").decode("ascii")
     ```
+
+---
+
+#### Day 147: Automated SAML 2.0 XML Signature & Assertion Security Auditor
+* **Date:** December 15, 2026
+* **What I Did:** Built an Enterprise IAM security auditor in Python to validate SAML 2.0 assertions against XML Signature Wrapping (XSW), deprecated `rsa-sha1` signing algorithms, cross-SP Audience mismatches, and expired temporal conditions.
+* **Key Concept:** Enterprise SAML SSO requires binding the XML digital signature directly to the parsed `<saml:Assertion>` node while strictly verifying `Audience`, `Recipient`, and `NotOnOrAfter` windows.
+* **Code Snippet:**
+    ```python
+    if not item["signature_covers_parsed_node"]:
+        findings.append("Critical - XML Signature Wrapping (XSW) Risk: Signature URI does not bind to parsed node!")
+    ```
