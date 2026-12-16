@@ -1819,3 +1819,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not item["signature_covers_parsed_node"]:
         findings.append("Critical - XML Signature Wrapping (XSW) Risk: Signature URI does not bind to parsed node!")
     ```
+
+---
+
+#### Day 148: Automated WebAuthn / FIDO2 Phishing-Resistant MFA Auditor
+* **Date:** December 16, 2026
+* **What I Did:** Built an Identity & Access Management (IAM) security auditor in Python to evaluate WebAuthn / FIDO2 Relying Party policies and verify cryptographic `rpIdHash` origin binding, User Verification (`UV`) flags, and `signCount` monotonicity against cloned authenticators.
+* **Key Concept:** FIDO2 passkeys and hardware security keys defeat Adversary-in-the-Middle (AiTM) phishing by cryptographically binding every signature to the exact `SHA-256(rpId)` browser origin domain.
+* **Code Snippet:**
+    ```python
+    if item["rp_id_hash_hex"] != EXPECTED_RP_ID_HASH:
+        findings.append("Critical - RP ID Hash Mismatch: Blocked phishing proxy / origin mismatch!")
+    ```
