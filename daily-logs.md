@@ -1843,3 +1843,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if not rot_enabled or rot_days is None:
         findings.append(f"High - Key Rotation Disabled: Enable automatic rotation (<= {MAX_ROTATION_DAYS} days).")
     ```
+
+---
+
+#### Day 150 (Milestone): Automated RBAC vs. ABAC Least-Privilege & SoD Auditor
+* **Date:** December 19, 2026
+* **What I Did:** Built an IAM policy auditor in Python for the Day 150 milestone (75% complete!) to detect wildcard permissions (`*`), Separation of Duties (SoD) conflicts (`payment:create` + `payment:approve`), and missing Zero-Trust ABAC conditions (`mfa_verified`, `managed_device`) on production roles.
+* **Key Concept:** Combining least-privilege RBAC with context-aware ABAC conditions prevents privilege creep, enforces Separation of Duties, and limits blast radius across production identities.
+* **Code Snippet:**
+    ```python
+    for act_a, act_b in SOD_CONFLICT_PAIRS:
+        if act_a in actions and act_b in actions:
+            findings.append(f"Critical - Separation of Duties (SoD) Conflict: Role combines '{act_a}' and '{act_b}'.")
+    ```
