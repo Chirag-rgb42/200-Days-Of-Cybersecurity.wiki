@@ -1856,3 +1856,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         if act_a in actions and act_b in actions:
             findings.append(f"Critical - Separation of Duties (SoD) Conflict: Role combines '{act_a}' and '{act_b}'.")
     ```
+
+---
+
+#### Day 151: Automated Post-Quantum Cryptography (PQC) Readiness Auditor
+* **Date:** December 19, 2026
+* **What I Did:** Built a Python Cryptographic Bill of Materials (CBOM) auditor to evaluate systems for quantum-vulnerable asymmetric algorithms (`RSA`, `ECDSA`), **Harvest Now, Decrypt Later (HNDL)** exposure based on data shelf-life, `AES-128` vs. `AES-256` strength, and NIST PQC readiness (`ML-KEM`, `ML-DSA`).
+* **Key Concept:** Transitioning to post-quantum security starts with crypto-agility and identifying long-lived data protected only by classical RSA/ECC before attackers can harvest and later decrypt it.
+* **Code Snippet:**
+    ```python
+    if alg in QUANTUM_VULNERABLE_KEM_SIG and shelf_life >= HNDL_CRITICAL_YEARS:
+        hndl_risks += 1
+    ```
