@@ -1868,3 +1868,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if alg in QUANTUM_VULNERABLE_KEM_SIG and shelf_life >= HNDL_CRITICAL_YEARS:
         hndl_risks += 1
     ```
+
+---
+
+#### Day 152: Automated JWT Key Rotation & JWKS Caching Security Auditor
+* **Date:** December 21, 2026
+* **What I Did:** Built a Python IAM security auditor to check JWT verification policies for `alg: none` bypasses, untrusted embedded `jwk` headers, overly long JWKS cache TTLs, and overdue asymmetric signing-key rotations.
+* **Key Concept:** Safe JWT verification pairs strict asymmetric algorithm allowlists and trusted JWKS key resolution with short JWKS cache TTLs and timely signing-key rotation.
+* **Code Snippet:**
+    ```python
+    if key["status"] == "active" and age_days > MAX_SIGNING_KEY_AGE_DAYS:
+        findings.append(f"High - Active Key '{key['kid']}' Exceeds Max Age ({age_days}d).")
+    ```
