@@ -1880,3 +1880,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
     if key["status"] == "active" and age_days > MAX_SIGNING_KEY_AGE_DAYS:
         findings.append(f"High - Active Key '{key['kid']}' Exceeds Max Age ({age_days}d).")
     ```
+
+---
+
+#### Day 153: Automated Hardware Security Module (HSM) & Key Ceremony Security Auditor
+* **Date:** December 22, 2026
+* **What I Did:** Built a Python security auditor to evaluate HSM key attributes (`extractable`, `sensitive`, FIPS tier, quorum threshold) and audit key-ceremony records for dual authorization and unique custodian sign-offs.
+* **Key Concept:** Hardware key protection combines non-extractable HSM boundaries with M-of-N dual control during key ceremonies so no single operator can export or misuse high-value keys.
+* **Code Snippet:**
+    ```python
+    if len(unique_approvers) < needed:
+        findings.append(f"Critical - Quorum Shortfall ({len(unique_approvers)} unique approver(s) < {needed} required).")
+    ```
+
