@@ -1893,3 +1893,16 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         findings.append(f"Critical - Quorum Shortfall ({len(unique_approvers)} unique approver(s) < {needed} required).")
     ```
 
+
+---
+
+#### Day 154: Automated OAuth Refresh Token Reuse & Sender-Constrained Token Auditor
+* **Date:** December 24, 2026
+* **What I Did:** Built an IAM security auditor in Python to detect replay of already-rotated refresh tokens, flag excessive refresh TTLs and unrequested scope escalation, and verify DPoP/sender-constrained (`cnf`) proof-of-possession bindings on access tokens.
+* **Key Concept:** Refresh token rotation with reuse-triggered family revocation and sender-constrained tokens (such as DPoP or mTLS-bound tokens) limit the impact of stolen tokens.
+* **Code Snippet:**
+    ```python
+    if ev["is_already_rotated"]:
+        revoked_families.add(fam)
+        findings.append(f"Critical - Refresh Token Reuse Detected ('{ev['token_id']}'): Revoke family '{fam}'.")
+    ```
