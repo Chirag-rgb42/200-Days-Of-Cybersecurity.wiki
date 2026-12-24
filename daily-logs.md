@@ -1906,3 +1906,15 @@ Use this page to track daily breakthroughs, code snippets, and challenges.
         revoked_families.add(fam)
         findings.append(f"Critical - Refresh Token Reuse Detected ('{ev['token_id']}'): Revoke family '{fam}'.")
     ```
+
+---
+
+#### Day 155: Automated PAM & Just-in-Time (JIT) Elevation Security Auditor
+* **Date:** December 24, 2026
+* **What I Did:** Built a Python IAM auditor to detect permanent standing privileged roles, self-approved JIT elevations, missing ticket justifications, missing MFA step-ups, overlong TTLs, and expired sessions left active.
+* **Key Concept:** Zero Standing Privilege (ZSP) replaces permanent admin access with short-lived, ticketed, peer-approved, and MFA-protected Just-in-Time (JIT) elevations.
+* **Code Snippet:**
+    ```python
+    if g["still_active"] and now_utc > g["expires_at"]:
+        findings.append("Critical - Zombie Elevation Active Past Expiry: Revoke session immediately!")
+    ```
